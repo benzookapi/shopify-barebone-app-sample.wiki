@@ -1,4 +1,4 @@
-# Video demos for samples
+# Video samples
 
 ## Session Token 
 
