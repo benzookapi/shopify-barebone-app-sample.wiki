@@ -2,7 +2,7 @@
 
 ## Session Token 
 
-- ### [Basic usage of Session Token](https://user-images.githubusercontent.com/899580/215698973-f91e93bc-8699-426b-8302-8704e63fa721.mp4)
+- ### [Basic usage of Session Token](https://user-images.githubusercontent.com/899580/216690835-a8615fb0-0a91-4357-9548-e551a46093f7.mp4)
 
 - ### [For external service connection](https://user-images.githubusercontent.com/899580/215689359-724b5000-cf86-4b6c-92bf-71b724632059.mp4)
 
