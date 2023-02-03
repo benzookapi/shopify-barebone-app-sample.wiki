@@ -16,4 +16,4 @@
 
 ## Function for Discount
 
-- ### Automatic discount working with customer metafields
+- ### [Automatic discount working with customer metafields](https://user-images.githubusercontent.com/899580/216708433-be7bbfbd-30aa-480e-a165-e528f33f5901.mp4)
