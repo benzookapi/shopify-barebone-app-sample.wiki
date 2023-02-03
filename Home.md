@@ -8,7 +8,7 @@
 
 ## Admin Link
 
-- ### External page protection and link to selected data
+- ### [External page protection and link to selected data](https://user-images.githubusercontent.com/899580/216701356-63f44dbe-8525-4d53-a721-6a729b0cd126.mp4)
 
 ## Theme App Extension
 
