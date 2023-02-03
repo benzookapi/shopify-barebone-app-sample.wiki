@@ -12,7 +12,7 @@
 
 ## Theme App Extension
 
-- ### Theme editor and storefront working with app proxies
+- ### [Theme editor and storefront working with app proxies](https://user-images.githubusercontent.com/899580/216705808-70d3b6ad-f7b7-4091-95ec-c45cc9a79502.mp4)
 
 ## Function for Discount
 
