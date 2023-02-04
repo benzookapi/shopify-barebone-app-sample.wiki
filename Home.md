@@ -18,6 +18,11 @@
 
 - ### [Automatic discount working with customer metafields](https://user-images.githubusercontent.com/899580/216708433-be7bbfbd-30aa-480e-a165-e528f33f5901.mp4)
 
+## Function for Shipping
+
+- ### [Shipping rate filtering by input zip code](https://user-images.githubusercontent.com/899580/216774947-bfe6ccf2-aed8-413c-9931-6dc5d3d240a1.mp4)
+
+
 ## Function for Payment
 
 - ### [Payment method filtering by selected shipping rate (delivery option)](https://user-images.githubusercontent.com/899580/216765424-238f91c8-ad63-43b6-959f-94632cdf1ac4.mp4)
