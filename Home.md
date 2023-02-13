@@ -20,7 +20,7 @@
 
 ## Function for Shipping
 
-- ### [Shipping rate filtering by input zip code](https://user-images.githubusercontent.com/899580/218434629-76c310b0-058f-42b5-a14c-e0ddf8ce3dc6.mov)
+- ### [Shipping rate filtering by input zip code](https://user-images.githubusercontent.com/899580/218436786-3fcd2802-6acc-4c32-b0ca-030184cbcee5.mp4)
 
 ## Function for Payment
 
