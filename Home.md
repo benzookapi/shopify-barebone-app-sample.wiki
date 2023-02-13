@@ -24,7 +24,7 @@
 
 ## Function for Payment
 
-- ### [Payment method filtering by selected shipping rate (delivery option)](https://user-images.githubusercontent.com/899580/216765424-238f91c8-ad63-43b6-959f-94632cdf1ac4.mp4)
+- ### [Payment method filtering by selected shipping rate](https://user-images.githubusercontent.com/899580/218440555-dd03d864-71e4-4f26-9414-f0701598c98e.mp4)
 
 ## Web Pixels
 
