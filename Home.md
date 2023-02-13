@@ -28,4 +28,4 @@
 
 ## Web Pixels
 
-- ### [Sending checkout events to GA4 through their API](https://user-images.githubusercontent.com/899580/218306143-dca20706-b564-4573-a336-11016e479ed1.mp4)
+- ### [Sending checkout events to GA4 through their API](https://user-images.githubusercontent.com/899580/218447647-030d9bca-13e3-40d0-8530-a64e402c359f.mp4)
