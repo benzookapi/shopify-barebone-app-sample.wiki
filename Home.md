@@ -29,3 +29,7 @@
 ## Web Pixels
 
 - ### [Sending checkout events to GA4 through their API](https://user-images.githubusercontent.com/899580/218447647-030d9bca-13e3-40d0-8530-a64e402c359f.mp4)
+
+## Post-purchase
+
+- ### [Upsell products set in each metafield and get the shop review score in the post-purchase flow](https://user-images.githubusercontent.com/899580/219054274-a04af128-c1d8-43f6-9a9c-583bff239fcd.mp4)
