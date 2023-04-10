@@ -33,3 +33,7 @@
 ## Post-purchase
 
 - ### [Upsell products set in each metafield and get the shop review score in the post-purchase flow](https://user-images.githubusercontent.com/899580/219054274-a04af128-c1d8-43f6-9a9c-583bff239fcd.mp4)
+
+## Checkout UI Extensions
+
+- ### [Upsell products set in each metafield and get the shop review score in the post-purchase flow](https://user-images.githubusercontent.com/899580/219054274-a04af128-c1d8-43f6-9a9c-583bff239fcd.mp4)
