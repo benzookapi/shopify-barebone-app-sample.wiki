@@ -40,6 +40,6 @@
 
 - ### [Clone a checkout from upsell using Storefront API and set an blacklisted IP address](https://user-images.githubusercontent.com/899580/231550720-022ebf55-035d-4117-95b6-9f7894b76b3d.mp4)
 
-- ### [Show the current line items in smart phone view only for the collapsed menu]()
+- ### [Show the current line items in smart phone only for the collapsed order summary](https://user-images.githubusercontent.com/899580/231552190-7727e29b-4cb9-4b9b-ac24-4ca150af8be1.mp4)
 
 
