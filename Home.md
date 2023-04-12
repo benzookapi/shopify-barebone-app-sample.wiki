@@ -36,4 +36,4 @@
 
 ## Checkout UI Extensions
 
-- ### [Provide the same upsell and review as post-purchase in pre-checkout also adding IP address blocking](https://user-images.githubusercontent.com/899580/219054274-a04af128-c1d8-43f6-9a9c-583bff239fcd.mp4)
+- ### [Provide the same upsell and review as post-purchase in pre-checkout with IP address blocking](https://user-images.githubusercontent.com/899580/219054274-a04af128-c1d8-43f6-9a9c-583bff239fcd.mp4)
