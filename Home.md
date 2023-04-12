@@ -38,7 +38,7 @@
 
 - ### [Provide the same upsell and review as post-purchase with IP address blocking](https://user-images.githubusercontent.com/899580/231545192-cd65d59f-78d5-48c6-987b-d2529b6a9e71.mp4)
 
-- ### [Clone a checkout from upsell using Storefront API and set an blacklisted IP address](https://user-images.githubusercontent.com/899580/231550720-022ebf55-035d-4117-95b6-9f7894b76b3d.mp4)
+- ### [Clone a checkout from upsell using Storefront API and set an blacklisted IP address](https://user-images.githubusercontent.com/899580/231557892-2dcaf28d-ffeb-4578-9d7e-e4cc5e7a441d.mp4)
 
 - ### [Show the current line items in smart phone only for the collapsed order summary](https://user-images.githubusercontent.com/899580/231552190-7727e29b-4cb9-4b9b-ac24-4ca150af8be1.mp4)
 
