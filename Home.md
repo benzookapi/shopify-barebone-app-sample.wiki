@@ -36,4 +36,10 @@
 
 ## Checkout UI Extensions
 
-- ### [Provide the same upsell and review as post-purchase with IP address blocking](https://user-images.githubusercontent.com/899580/219054274-a04af128-c1d8-43f6-9a9c-583bff239fcd.mp4)
+- ### [Provide the same upsell and review as post-purchase with IP address blocking](https://user-images.githubusercontent.com/899580/231545192-cd65d59f-78d5-48c6-987b-d2529b6a9e71.mp4)
+
+- ### [Clone a new checkout from upsell products using Storefront API mutation and set an blacklisted IP address]()
+
+- ### [Show the current line items in smart phone view only for the collapsed menu]()
+
+
