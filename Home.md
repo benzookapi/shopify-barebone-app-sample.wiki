@@ -42,4 +42,6 @@
 
 - ### [Show the current line items in smart phone only for the collapsed order summary](https://user-images.githubusercontent.com/899580/231552190-7727e29b-4cb9-4b9b-ac24-4ca150af8be1.mp4)
 
+- ### [Block the current checkout with a specific text like "Coming Soon!" and clear cart if a larger quantity is given than a specific number to fraud prevention](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/0936efde-b81a-44ef-876c-834271e62a02)
+
 
