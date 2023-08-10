@@ -14,6 +14,8 @@
 
 - ### [Theme editor and storefront working with app proxies](https://user-images.githubusercontent.com/899580/216705808-70d3b6ad-f7b7-4091-95ec-c45cc9a79502.mp4)
 
+- ### [Line item properties, and Cart notes and attributes insertion without touching Theme Liquid by JavaScript](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/f1fb93b5-34da-4440-b10a-fe8ad28d6c68)
+
 ## Function for Discount
 
 - ### [Automatic discount working with customer metafields](https://user-images.githubusercontent.com/899580/216708433-be7bbfbd-30aa-480e-a165-e528f33f5901.mp4)
