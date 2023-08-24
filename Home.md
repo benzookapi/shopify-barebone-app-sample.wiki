@@ -24,11 +24,14 @@
 - [Dev. doc](https://shopify.dev/docs/apps/online-store/app-proxies)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/blob/main/extensions/my-theme-app-ext/blocks/app-embed-block.liquid)
 
-- ## [Line item properties, and Cart notes and attributes insertion without touching Theme Liquid by JavaScript](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/f1fb93b5-34da-4440-b10a-fe8ad28d6c68)
+## Line item properties, and Cart notes and attributes insertion without touching Theme Liquid by JavaScript
+[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/f1fb93b5-34da-4440-b10a-fe8ad28d6c68)
+- [Dev. doc](https://shopify.dev/docs/themes/architecture/templates/product#line-item-properties)
+- [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/blob/main/extensions/my-theme-app-ext/blocks/app-block.liquid)
 
 # Function for Discount
 
-- ## [Automatic discount working with customer metafields](https://user-images.githubusercontent.com/899580/216708433-be7bbfbd-30aa-480e-a165-e528f33f5901.mp4)
+## [Automatic discount working with customer metafields](https://user-images.githubusercontent.com/899580/216708433-be7bbfbd-30aa-480e-a165-e528f33f5901.mp4)
 
 # Function for Shipping
 
