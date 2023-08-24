@@ -5,15 +5,17 @@
 - [Dev. doc](https://shopify.dev/docs/api/app-bridge-library/reference/id-token)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/blob/main/frontend/src/pages/SessionToken.jsx)
 
-
 ## For external service connection
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/f8d28235-484a-4bf9-984d-30754a9289a9)
-
+- [Dev. doc](https://openid.net/specs/openid-connect-core-1_0.html#IDToken%5C)
+- [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/blob/main/frontend/src/pages/Index.jsx)
 
 # Admin Link
 
-- ## External page protection and link to selected data
+## External page protection and link to selected data
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/f6666a82-4509-42d6-8932-40d8bbd7b173)
+- [Dev. doc](https://shopify.dev/docs/apps/app-extensions/getting-started#add-an-admin-link)
+- [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/blob/main/frontend/src/pages/AdminLink.jsx)
 
 # Theme App Extension
 
