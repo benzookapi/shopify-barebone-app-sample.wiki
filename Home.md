@@ -1,4 +1,4 @@
-# Session Token 
+# Session Token (ID Token)
 
 - ## Basic usage of Session Token (ID Token)
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/007a5cd3-8e54-40c9-acff-e92fac816f95)
