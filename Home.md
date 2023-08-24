@@ -29,25 +29,25 @@
 - [Dev. doc](https://shopify.dev/docs/themes/architecture/templates/product#line-item-properties)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/blob/main/extensions/my-theme-app-ext/blocks/app-block.liquid)
 
-# Function for Discount
+# [Function for Discount](https://shopify.dev/docs/api/functions/reference/order-discounts)
 
 ## Automatic discount working with customer metafields
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/cf6f9437-6dfa-4e43-a310-3dcbac7f1bc4)
-- [Dev. doc](https://shopify.dev/docs/api/functions/reference/order-discounts)
+- [Dev. doc](https://shopify.dev/docs/api/functions/reference/order-discounts/graphql)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/tree/main/extensions/my-function-discount-ext)
 
-# Function for Shipping
+# [Function for Shipping](https://shopify.dev/docs/api/functions/reference/delivery-customization)
 
 ## Shipping rate filtering by input zip code
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/308e5f95-3b64-4d62-8622-7f9d84645cf8)
-- [Dev. doc](https://shopify.dev/docs/api/functions/reference/delivery-customization)
+- [Dev. doc](https://shopify.dev/docs/api/functions/reference/delivery-customization/graphql)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/tree/main/extensions/my-function-shipping-ext)
 
-# Function for Payment
+# [Function for Payment](https://shopify.dev/docs/api/functions/reference/payment-customization)
 
 ## Payment method filtering by selected shipping rate
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/74995663-a9e1-4b45-b1e7-34fef134e36f)
-- [Dev. doc](https://shopify.dev/docs/api/functions/reference/payment-customization)
+- [Dev. doc](https://shopify.dev/docs/api/functions/reference/payment-customization/graphql)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/tree/main/extensions/my-function-payment-ext)
 
 # Web Pixels
