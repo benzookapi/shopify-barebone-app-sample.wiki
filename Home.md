@@ -50,11 +50,11 @@
 - [Dev. doc](https://shopify.dev/docs/api/functions/reference/payment-customization/graphql)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/tree/main/extensions/my-function-payment-ext)
 
-# Web Pixels
+# [Web Pixels](https://shopify.dev/docs/apps/marketing/pixels)
 
 ## Sending checkout events to GA4 through their API
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/26c1954f-47bc-4335-9fd9-0829fc97200e)
-- [Dev. doc](https://shopify.dev/docs/apps/marketing/pixels)
+- [Dev. doc](https://shopify.dev/docs/api/pixels/customer-events)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/tree/main/extensions/my-web-pixel-ext)
 
 # Post-purchase
