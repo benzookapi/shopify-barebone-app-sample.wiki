@@ -1,15 +1,16 @@
 # Session Token 
 
 - ## Basic usage of Session Token (ID Token)
-[Basic usage of Session Token (ID Token)](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/007a5cd3-8e54-40c9-acff-e92fac816f95)
+[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/007a5cd3-8e54-40c9-acff-e92fac816f95)
 
 - ## For external service connection
-[For external service connection](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/f8d28235-484a-4bf9-984d-30754a9289a9)
+[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/f8d28235-484a-4bf9-984d-30754a9289a9)
 
 
 # Admin Link
 
-- ## [External page protection and link to selected data](https://user-images.githubusercontent.com/899580/216701356-63f44dbe-8525-4d53-a721-6a729b0cd126.mp4)
+- ## External page protection and link to selected data
+[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/f6666a82-4509-42d6-8932-40d8bbd7b173)
 
 # Theme App Extension
 
