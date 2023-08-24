@@ -1,11 +1,13 @@
-# Video samples
+# Demo library
 
 ## Session Token 
 
 - ### Basic usage of Session Token (ID Token)
 [Basic usage of Session Token (ID Token)](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/007a5cd3-8e54-40c9-acff-e92fac816f95)
 
-- ### [For external service connection](https://user-images.githubusercontent.com/899580/215689359-724b5000-cf86-4b6c-92bf-71b724632059.mp4)
+- ### For external service connection
+[For external service connection](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/f8d28235-484a-4bf9-984d-30754a9289a9)
+
 
 ## Admin Link
 
