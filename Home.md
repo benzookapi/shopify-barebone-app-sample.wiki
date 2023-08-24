@@ -59,7 +59,10 @@
 
 # Post-purchase
 
-- ## [Upsell products set in each metafield and get the shop review score in the post-purchase flow](https://user-images.githubusercontent.com/899580/219054274-a04af128-c1d8-43f6-9a9c-583bff239fcd.mp4)
+## Upsell products set in each metafield and get the shop review score in the post-purchase flow
+[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/b7fd321e-0035-4e61-ba4a-7ca04657c26a)
+- [Dev. doc](https://shopify.dev/docs/apps/checkout/product-offers/post-purchase)
+- [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/tree/main/extensions/my-post-purchase-ext)
 
 # Checkout UI Extensions
 
