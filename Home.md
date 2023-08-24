@@ -2,7 +2,7 @@
 
 ## Session Token 
 
-- ### [Basic usage of Session Token](https://user-images.githubusercontent.com/899580/216690835-a8615fb0-0a91-4357-9548-e551a46093f7.mp4)
+- ### [Basic usage of Session Token (ID Token)](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/007a5cd3-8e54-40c9-acff-e92fac816f95)
 
 - ### [For external service connection](https://user-images.githubusercontent.com/899580/215689359-724b5000-cf86-4b6c-92bf-71b724632059.mp4)
 
