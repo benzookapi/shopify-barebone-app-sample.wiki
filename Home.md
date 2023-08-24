@@ -1,9 +1,12 @@
 # Session Token (ID Token)
 
-- ## Basic usage of Session Token (ID Token)
+## Basic usage of Session Token (ID Token)
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/007a5cd3-8e54-40c9-acff-e92fac816f95)
+  - [Dev. doc](https://shopify.dev/docs/api/app-bridge-library/reference/id-token)
+  - [Get the code!](https://github.com/benzookapi/shopify-barebone-app-sample/blob/main/frontend/src/pages/SessionToken.jsx)
 
-- ## For external service connection
+
+## For external service connection
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/f8d28235-484a-4bf9-984d-30754a9289a9)
 
 
