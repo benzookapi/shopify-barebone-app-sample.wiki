@@ -57,14 +57,14 @@
 - [Dev. doc](https://shopify.dev/docs/api/pixels/customer-events)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/tree/main/extensions/my-web-pixel-ext)
 
-# Post-purchase
+# [Post-purchase](https://shopify.dev/docs/apps/checkout/product-offers/post-purchase)
 
 ## Upsell products set in each metafield and get the shop review score in the post-purchase flow
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/b7fd321e-0035-4e61-ba4a-7ca04657c26a)
-- [Dev. doc](https://shopify.dev/docs/apps/checkout/product-offers/post-purchase)
+- [Dev. doc](https://shopify.dev/docs/apps/checkout/product-offers/post-purchase/getting-started)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/tree/main/extensions/my-post-purchase-ext)
 
-# Checkout UI Extensions
+# [Checkout UI Extensions]((https://shopify.dev/docs/api/checkout-ui-extensions))
 
 ## Provide the same upsell and review as post-purchase with IP address blocking
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/cef62252-bdbf-4774-8588-48430414384e)
