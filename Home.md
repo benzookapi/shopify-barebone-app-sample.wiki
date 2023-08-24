@@ -38,11 +38,17 @@
 
 # Function for Shipping
 
-- ## [Shipping rate filtering by input zip code](https://user-images.githubusercontent.com/899580/218436786-3fcd2802-6acc-4c32-b0ca-030184cbcee5.mp4)
+## Shipping rate filtering by input zip code
+[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/308e5f95-3b64-4d62-8622-7f9d84645cf8)
+- [Dev. doc](https://shopify.dev/docs/api/functions/reference/delivery-customization)
+- [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/tree/main/extensions/my-function-shipping-ext)
 
 # Function for Payment
 
-- ## [Payment method filtering by selected shipping rate](https://user-images.githubusercontent.com/899580/218440555-dd03d864-71e4-4f26-9414-f0701598c98e.mp4)
+## Payment method filtering by selected shipping rate
+[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/74995663-a9e1-4b45-b1e7-34fef134e36f)
+- [Dev. doc](https://shopify.dev/docs/api/functions/reference/payment-customization)
+- [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/tree/main/extensions/my-function-payment-ext)
 
 # Web Pixels
 
