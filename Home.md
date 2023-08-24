@@ -64,25 +64,25 @@
 - [Dev. doc](https://shopify.dev/docs/apps/checkout/product-offers/post-purchase/getting-started)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/tree/main/extensions/my-post-purchase-ext)
 
-# [Checkout UI Extensions]((https://shopify.dev/docs/api/checkout-ui-extensions))
+# [Checkout UI Extensions](https://shopify.dev/docs/api/checkout-ui-extensions)
 
 ## Provide the same upsell and review as post-purchase with IP address blocking
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/cef62252-bdbf-4774-8588-48430414384e)
-- [Dev. doc](https://shopify.dev/docs/api/checkout-ui-extensions)
+- [Dev. doc](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/checkoutapi)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/tree/main/extensions/my-checkout-ui-ext)
 
 ## Clone a checkout from upsell using Storefront API and set an blacklisted IP address
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/b0a8a962-7919-4e72-b8ef-8f8635f908f2)
-- [Dev. doc](https://shopify.dev/docs/api/checkout-ui-extensions)
+- [Dev. doc](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/configuration#api-access)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/tree/main/extensions/my-checkout-ui-ext)
 
 ## Show the current line items in smart phone only for the collapsed order summary
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/d28f7b01-d4df-49ed-b347-064f7af8cca8)
-- [Dev. doc](https://shopify.dev/docs/api/checkout-ui-extensions)
+- [Dev. doc](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/components/utilities/stylehelper)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/tree/main/extensions/my-checkout-ui-ext)
 
 ## Block the checkout with "COMING SOON!" message and clear the cart if a larger quantity is given than allowed one
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/0936efde-b81a-44ef-876c-834271e62a02)
-- [Dev. doc](https://shopify.dev/docs/api/checkout-ui-extensions)
+- [Dev. doc](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/checkoutapi#properties-propertydetail-applycartlineschange)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/tree/main/extensions/my-checkout-ui-ext)
 
