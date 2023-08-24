@@ -31,7 +31,10 @@
 
 # Function for Discount
 
-## [Automatic discount working with customer metafields](https://user-images.githubusercontent.com/899580/216708433-be7bbfbd-30aa-480e-a165-e528f33f5901.mp4)
+## Automatic discount working with customer metafields
+[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/cf6f9437-6dfa-4e43-a310-3dcbac7f1bc4)
+- [Dev. doc](https://shopify.dev/docs/api/functions/reference/order-discounts)
+- [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/tree/main/extensions/my-function-discount-ext)
 
 # Function for Shipping
 
