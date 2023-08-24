@@ -17,7 +17,7 @@
 - [Dev. doc](https://shopify.dev/docs/api/app-bridge/previous-versions/app-bridge-from-npm/app-setup)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/blob/main/frontend/src/pages/AdminLink.jsx)
 
-# Theme App Extension
+# [Theme App Extension](https://shopify.dev/docs/apps/online-store/theme-app-extensions)
 
 ## Theme editor and storefront working with App proxies
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/835b29fe-80ac-459e-ba01-b12d9afacac9)
