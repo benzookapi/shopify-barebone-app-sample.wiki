@@ -81,7 +81,7 @@
 - [Dev. doc](https://shopify.dev/docs/api/checkout-ui-extensions)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/tree/main/extensions/my-checkout-ui-ext)
 
-## Block the checkout with "COMING SOON!" message and clear cart if a larger quantity is given than allowed one
+## Block the checkout with "COMING SOON!" message and clear the cart if a larger quantity is given than allowed one
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/0936efde-b81a-44ef-876c-834271e62a02)
 - [Dev. doc](https://shopify.dev/docs/api/checkout-ui-extensions)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/tree/main/extensions/my-checkout-ui-ext)
