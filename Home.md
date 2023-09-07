@@ -10,6 +10,11 @@
 - [Dev. doc](https://openid.net/specs/openid-connect-core-1_0.html#IDToken%5C)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/blob/main/frontend/src/pages/Index.jsx)
 
+## Non embedded apps cannot use App Bridge or Session Token, so should render the external page with your own JWT.
+[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/46009354-310e-4adf-b61f-4dc377ba6741)
+- [Dev. doc](https://shopify.dev/docs/apps/store/security/iframe-protection#apps-that-arent-embedded)
+- [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/blob/main/app.js)
+
 # [Admin Link](https://shopify.dev/docs/apps/admin/admin-links/getting-started)
 
 ## External page protection and link to selected data
