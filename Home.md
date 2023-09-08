@@ -16,8 +16,8 @@
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/blob/main/app.js)
 ### How to link a Shopify shop to an user of your external service.
 1. In the login page, you should send the JWT with the shop name during the login process.
-2. If the user login successfully, store the shop in your Database with the logged in user ID.
-3. At the next time the user is already logged in or log in again, your service already has the record of the ID and shop, you don't need to forward the Shopify app top URL to get JWT again.
+2. If the user login successfully, store the shop name in your Database with the logged-in user ID.
+3. At the next time that the user is already logged-in or log in again, your service already has the record of the ID and shop, and you no longer need to forward to the Shopify app page to get the JWT again.
 
 # [Admin Link](https://shopify.dev/docs/apps/admin/admin-links/getting-started)
 
