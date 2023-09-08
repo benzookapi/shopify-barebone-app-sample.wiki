@@ -10,10 +10,14 @@
 - [Dev. doc](https://openid.net/specs/openid-connect-core-1_0.html#IDToken%5C)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/blob/main/frontend/src/pages/Index.jsx)
 
-## Non embedded apps cannot use App Bridge or Session Token, so should render the external page with your own JWT.
+## Non embedded apps cannot use App Bridge or Session Token, so should render the external page with your own JWT
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/46009354-310e-4adf-b61f-4dc377ba6741)
 - [Dev. doc](https://shopify.dev/docs/apps/store/security/iframe-protection#apps-that-arent-embedded)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/blob/main/app.js)
+### How to link Shopify store and user ID of your external service.
+1. In the login page, you should send the shop in JWT during the login process.
+2. If the user login successfully, store the shop in your Database with the logged in user ID.
+3. At the next time the user is already logged in or log in again, your service already has the record of the ID and shop, you don't need to forward the Shopify app top URL to get JWT again.
 
 # [Admin Link](https://shopify.dev/docs/apps/admin/admin-links/getting-started)
 
