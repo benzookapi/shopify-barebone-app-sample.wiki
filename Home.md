@@ -14,10 +14,12 @@
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/46009354-310e-4adf-b61f-4dc377ba6741)
 - [Dev. doc](https://shopify.dev/docs/apps/store/security/iframe-protection#apps-that-arent-embedded)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/blob/main/app.js)
-### How to link a Shopify shop to an user of your external service.
+### How to link a Shopify shop to an user of your external service
 1. In the login page, you should send the JWT with the shop name during the login process.
 2. If the user login successfully, store the shop name in your Database with the logged-in user ID.
 3. At the next time that the user is already logged-in or log in again, your service already has the record of the ID and shop, and you no longer need to forward to the Shopify app page to get the JWT again.
+4. For publishing your app, this approach to limit the connecting point of your service and Shopify shops to the intial process of app install is mandatory (see [the guideline](https://shopify.dev/docs/apps/store/requirements#2-installation-and-setup)).
+5. Note that if your app is non embedded one, you can't get [Built for Shopify](https://shopify.dev/docs/apps/store/built-for-shopify/criteria) badge.
 
 # [Admin Link](https://shopify.dev/docs/apps/admin/admin-links/getting-started)
 
