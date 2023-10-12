@@ -26,7 +26,7 @@
 ## External page protection and link to selected data
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/f6666a82-4509-42d6-8932-40d8bbd7b173)
 - [Dev. doc](https://shopify.dev/docs/api/app-bridge/previous-versions/app-bridge-from-npm/app-setup)
-- [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/blob/main/frontend/src/pages/AdminLink.jsx)
+- [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample+adminlink&type=code)
 
 # [Theme App Extension](https://shopify.dev/docs/apps/online-store/theme-app-extensions)
 
