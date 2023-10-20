@@ -103,3 +103,10 @@
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/b404d517-0c60-406e-a2f3-8be5a37857c8)
 - [Dev. doc](https://shopify.dev/docs/apps/fulfillment/fulfillment-service-apps)
 - [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample+ordermanage&type=code)
+
+# [Multipass](https://shopify.dev/docs/api/multipass)
+
+## Login Shopify store with a dummy SSO  
+[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/507dc4ae-b85b-4baa-a507-ccad28f200b4)
+- [Dev. doc](https://shopify.dev/docs/api/multipass)
+- [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample+%2Fmultipass&type=code)
