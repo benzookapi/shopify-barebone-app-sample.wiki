@@ -110,3 +110,10 @@
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/507dc4ae-b85b-4baa-a507-ccad28f200b4)
 - [Dev. doc](https://shopify.dev/docs/api/multipass)
 - [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample+%2Fmultipass&type=code)
+
+# [Bulk Operation](https://shopify.dev/docs/api/usage/bulk-operations)
+
+## Import product data using JSONL file upload
+[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/7e0668d0-b231-4d46-8dd9-8590458a7b33)
+- [Dev. doc](https://shopify.dev/docs/api/usage/bulk-operations/imports)
+- [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample+%2Fbulkoperation&type=code)
