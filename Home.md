@@ -105,6 +105,7 @@
 - [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample+ordermanage&type=code)
 ### TIPS: Inventory status transformation
 - Before checkout: [Available] -> After checkout: [Committed] -> After fulfillment: [Gone = the number is decreased]
+  - [Dev. doc](https://shopify.dev/docs/apps/fulfillment/inventory-management-apps)
 
 # [Multipass](https://shopify.dev/docs/api/multipass)
 
