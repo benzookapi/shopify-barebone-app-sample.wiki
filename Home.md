@@ -106,6 +106,9 @@
 ### TIPS: Inventory status transformation
 - Before checkout: [Available] -> After checkout: [Committed] -> After fulfillment: [Gone = the number is decreased]
   - [Dev. doc](https://shopify.dev/docs/apps/fulfillment/inventory-management-apps)
+- If you send back the latest inventory status with quantities to the external master system, query [Inventory Item] and [Inventory Level] in a webhook or batch process.
+  - [Dev. doc](https://shopify.dev/docs/apps/fulfillment/inventory-management-apps/quantities-states)
+  - [Dev. doc](https://shopify.dev/docs/apps/fulfillment/inventory-management-apps#webhooks) 
 
 # [Multipass](https://shopify.dev/docs/api/multipass)
 
