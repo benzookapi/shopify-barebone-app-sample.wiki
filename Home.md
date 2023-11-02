@@ -104,9 +104,9 @@
 - [Dev. doc](https://shopify.dev/docs/apps/fulfillment/fulfillment-service-apps)
 - [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample+ordermanage&type=code)
 ### TIPS: Inventory status transformation
-- Before checkout: [Available] -> After checkout: [Committed] -> After fulfillment: [Gone = the number is decreased]
+- Before checkout: [Available] -> After checkout: [Committed] -> After fulfillment: [No status = the quantity is decreased]
   - [Dev. doc](https://shopify.dev/docs/apps/fulfillment/inventory-management-apps)
-  - You can catch the change in [inventory_levels/update webhook](https://shopify.dev/docs/api/admin-graphql/unstable/enums/WebhookSubscriptionTopic#value-inventorylevelsupdate) to query [Inventory Item & Inventory Level](https://shopify.dev/docs/apps/fulfillment/inventory-management-apps/quantities-states) to send back the latest quantities with the status to your external system in each change above.
+  - You can catch the change in [inventory_levels/update webhook](https://shopify.dev/docs/api/admin-graphql/unstable/enums/WebhookSubscriptionTopic#value-inventorylevelsupdate) to query [Inventory Item & Inventory Level](https://shopify.dev/docs/apps/fulfillment/inventory-management-apps/quantities-states) to send back the latest quantities and status to your external system.
 
 # [Multipass](https://shopify.dev/docs/api/multipass)
 
