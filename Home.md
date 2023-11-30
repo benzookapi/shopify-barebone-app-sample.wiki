@@ -126,8 +126,8 @@
 
 ## Checkout creation with a public token in a plain HTML page
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/9cd61150-fa2c-4ada-9b5a-5b3fc3028e42)
-- [Dev. doc](https://shopify.dev/docs/api/storefront)
-- [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/blob/main/views/storefront.html)
+- [Dev. doc](https://shopify.dev/docs/api/storefront/unstable/mutations/checkoutCreate)
+- [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample+checkoutCreate&type=code)
 
 ## How the public token is used at the client side
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/cb2e9ea1-1d5b-49f4-95ca-d79a8a041597)
@@ -148,4 +148,14 @@
 - [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample+%40inContext&type=code)
 
 ### TIPS
-- Checkout context depends on `BuyerIdentity`, so even if you create a checkout with a country locale (e.g. `US`), if the logged in customer has another country address (e.g. `JP`)m the checkout context gets override with the customer's buyer identity.
+- Checkout context depends on `BuyerIdentity`, so even if you create a checkout with a country locale (e.g. `US`), if the logged in customer has another country address (e.g. `JP`), the checkout context gets override with the customer's buyer identity.
+
+## Cart creation with a public token in a plain HTML page
+[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/c8b84cf7-4c61-42f2-a8c7-70ab82608e05)
+- [Dev. doc](https://shopify.dev/docs/api/storefront/unstable/mutations/cartCreate)
+- [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample+cartCreate&type=code)
+
+
+### TIPS
+- **Checkout initiation flow** flow and **Cart initiation flow** cannot be merged so you have to decide which flow you use for your storefront. If you don't need cart function or already have your own cart integration, checkout flow might be better with more flexible shipping address preset for login or guest buyers. IF you need cart or want to use Shopify cart, cart flow might be better with some estimation data like tax and shipping cost.
+- **Checkout data** cannot be retrieved with ID by another app, and its check URL is supposed to be private. **Cart data** can be retrieved by ID by another app, and its checkout URL is supposed to be shared with online and POS buyer journey. 
