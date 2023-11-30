@@ -122,21 +122,27 @@
 - [Dev. doc](https://shopify.dev/docs/api/usage/bulk-operations/imports)
 - [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample+%2Fbulkoperation&type=code)
 
-# [Storefront API](https://shopify.dev/docs/api/storefront)
+# [Storefront API](https://shopify.dev/docs/custom-storefronts/building-with-the-storefront-api/)
 
 ## Checkout creation with a public token in a plain HTML page
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/9cd61150-fa2c-4ada-9b5a-5b3fc3028e42)
-- [Dev. doc](https://shopify.dev/docs/api/usage/authentication#access-tokens-for-the-storefront-api)
+- [Dev. doc](https://shopify.dev/docs/api/storefront)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/blob/main/views/storefront.html)
 
 ## How the public token is used at the client side
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/cb2e9ea1-1d5b-49f4-95ca-d79a8a041597)
+- [Dev. doc](https://shopify.dev/docs/api/usage/authentication#getting-started-with-public-access)
 - [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample%20callStorefrontAPI&type=code)
 
 ## How the private token is used at the server side
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/aff8e263-537e-4c27-8c0d-c38e06e176e4)
+- [Dev. doc](https://shopify.dev/docs/api/usage/authentication#getting-started-with-private-access)
 - [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample+router.post%28%27%2Fstorefront%27&type=code)
 
 ### TIPS
 - **Public Token** can be used for **Storefront API** only as `X-Shopify-Storefront-Access-Token` with `unauthenticated` scope only which can be revealed without expiration. **Private Token** can be used for **Admin API** as `X-Shopify-Access-Token` like OAuth Token, also for **Storefront API** as `Shopify-Storefront-Private-Token` With `authenticated` and `unauthenticated` scopes both (but they need to be included by the parent OAuth scopes) which can **NOT** be revealed and with expiration. **Public / Private Token** get disabled immediately once the parent OAuth token gets deactivated with the app uninstall or other token handling.
 
+## How to switch the language and country in context
+[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/9ee9ffe3-d7b9-49ff-ab5c-8da8e8e2e955)
+- [Dev. doc](https://shopify.dev/docs/custom-storefronts/building-with-the-storefront-api/markets/)
+- [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample+%40inContext&type=code)
