@@ -129,6 +129,14 @@
 - [Dev. doc](https://shopify.dev/docs/api/usage/authentication#access-tokens-for-the-storefront-api)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/blob/main/views/storefront.html)
 
-## How the public token is used at the client side.
+## How the public token is used at the client side
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/cb2e9ea1-1d5b-49f4-95ca-d79a8a041597)
+- [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample%20callStorefrontAPI&type=code)
+
+## How the private token is used at the server side
+[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/aff8e263-537e-4c27-8c0d-c38e06e176e4)
+- [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample+router.post%28%27%2Fstorefront%27&type=code)
+
+### TIPS
+- Public token can be used for Storefront API only as `X-Shopify-Storefront-Access-Token` with `unauthenticated` scope only which can be revealed without expiration. Private token can be used for Admin API as `X-Shopify-Access-Token` like OAuth token, also for Storefront API as `Shopify-Storefront-Private-Token` With `authenticated` and `unauthenticated` scopes both (but scopes need to be included by the parent OAuth scopes) which can NOT be revealed and with expiration.
 
