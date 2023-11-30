@@ -138,5 +138,5 @@
 - [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample+router.post%28%27%2Fstorefront%27&type=code)
 
 ### TIPS
-- Public token can be used for Storefront API only as `X-Shopify-Storefront-Access-Token` with `unauthenticated` scope only which can be revealed without expiration. Private token can be used for Admin API as `X-Shopify-Access-Token` like OAuth token, also for Storefront API as `Shopify-Storefront-Private-Token` With `authenticated` and `unauthenticated` scopes both (but scopes need to be included by the parent OAuth scopes) which can NOT be revealed and with expiration.
+- **Public Token** can be used for Storefront API only as `X-Shopify-Storefront-Access-Token` with `unauthenticated` scope only which can be revealed without expiration. **Private Token** can be used for Admin API as `X-Shopify-Access-Token` like OAuth Token, also for Storefront API as `Shopify-Storefront-Private-Token` With `authenticated` and `unauthenticated` scopes both (but they need to be included by the parent OAuth scopes) which can NOT be revealed and with expiration. Public / Private Token get disabled immediately once the parent OAuth token gets deactivated with the app uninstall or other token API usage.
 
