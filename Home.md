@@ -129,3 +129,6 @@
 - [Dev. doc](https://shopify.dev/docs/api/usage/authentication#access-tokens-for-the-storefront-api)
 - [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/blob/main/views/storefront.html)
 
+## How the public token is used at the client side.
+[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/cb2e9ea1-1d5b-49f4-95ca-d79a8a041597)
+
