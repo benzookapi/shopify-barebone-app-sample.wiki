@@ -121,3 +121,11 @@
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/7e0668d0-b231-4d46-8dd9-8590458a7b33)
 - [Dev. doc](https://shopify.dev/docs/api/usage/bulk-operations/imports)
 - [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample+%2Fbulkoperation&type=code)
+
+# [Storefront API](https://shopify.dev/docs/api/storefront)
+
+## Checkout creation with a public token in a plain HTML page
+[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/9cd61150-fa2c-4ada-9b5a-5b3fc3028e42)
+- [Dev. doc](https://shopify.dev/docs/api/usage/authentication#access-tokens-for-the-storefront-api)
+- [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/blob/main/views/storefront.html)
+
