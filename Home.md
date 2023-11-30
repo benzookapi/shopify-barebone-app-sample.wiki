@@ -157,5 +157,5 @@
 
 
 ### TIPS
-- **Checkout initiation flow** and **Cart initiation flow** cannot be merged so you have to decide which flow you use for your storefront. If you don't need cart function or already have your own cart integration, checkout flow might be better with more flexible shipping address preset for login or guest buyers. If you need cart or want to use Shopify cart, cart flow might be better with some estimation data like tax and shipping cost.
+- **Checkout initiation flow** and **Cart initiation flow** cannot be merged so you have to decide which flow you use for your storefront. If you don't need cart function or already have your own cart integration, checkout flow might be better with more `flexible shipping address preset` for login or guest buyers. If you need cart or want to use Shopify cart, cart flow might be better with some `estimation data like tax and shipping cost`.
 - **Checkout data** cannot be retrieved with ID by another app (e.g. [Storefront API GraphiQL explorer](https://shopify.dev/docs/custom-storefronts/building-with-the-storefront-api/api-exploration/graphiql-storefront-api)), and its checkout URL is supposed to be `private`. **Cart data** can be retrieved with ID by another app, and its checkout URL is supposed to be `shared` like online store and POS merging. 
