@@ -146,3 +146,6 @@
 [Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/9ee9ffe3-d7b9-49ff-ab5c-8da8e8e2e955)
 - [Dev. doc](https://shopify.dev/docs/custom-storefronts/building-with-the-storefront-api/markets/)
 - [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample+%40inContext&type=code)
+
+### TIPS
+- Checkout context depends on `BuyerIdentity`, so even if you create a checkout with a country locale (e.g. `US`), if the logged in customer has another country address (e.g. `JP`)m the checkout context gets override with the customer's buyer identity.
