@@ -6,12 +6,12 @@
 - [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample%20sessiontoken&type=code)
 
 ## For external service connection
-[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/f8d28235-484a-4bf9-984d-30754a9289a9)
+[Demo](https://github-production-user-asset-6210df.s3.amazonaws.com/899580/263046601-f8d28235-484a-4bf9-984d-30754a9289a9.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20231201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20231201T052707Z&X-Amz-Expires=300&X-Amz-Signature=5a510227898f984afe22ff2347efc102facfec88fc2d558fccd8cbec7e733f6b&X-Amz-SignedHeaders=host&actor_id=899580&key_id=0&repo_id=586176785)
 - [Dev. doc](https://openid.net/specs/openid-connect-core-1_0.html#IDToken%5C)
 - [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample%20mocklogin&type=code)
 
 ## Non embedded apps cannot use App Bridge or Session Token, so should render the external page with your own JWT
-[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/46009354-310e-4adf-b61f-4dc377ba6741)
+[Demo](https://github-production-user-asset-6210df.s3.amazonaws.com/899580/266449380-46009354-310e-4adf-b61f-4dc377ba6741.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20231201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20231201T052734Z&X-Amz-Expires=300&X-Amz-Signature=6922a50b87d2e2952cbf165adec4721b361d0943eb1d807bacfff7cc36705e09&X-Amz-SignedHeaders=host&actor_id=899580&key_id=0&repo_id=586176785)
 - [Dev. doc](https://shopify.dev/docs/apps/store/security/iframe-protection#apps-that-arent-embedded)
 - [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample%20mocklogin&type=code)
 ### How to link a Shopify shop to an user of your external service
@@ -24,7 +24,7 @@
 # [Admin Link](https://shopify.dev/docs/apps/admin/admin-links/getting-started)
 
 ## External page protection and link to selected data
-[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/f6666a82-4509-42d6-8932-40d8bbd7b173)
+[Demo](https://github-production-user-asset-6210df.s3.amazonaws.com/899580/263047737-f6666a82-4509-42d6-8932-40d8bbd7b173.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20231201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20231201T052758Z&X-Amz-Expires=300&X-Amz-Signature=b1348a3b3eef18c4d5d5081a0dbbeb03a8a4fb0d004a2a0643726ecdf5c0a421&X-Amz-SignedHeaders=host&actor_id=899580&key_id=0&repo_id=586176785)
 - [Dev. doc](https://shopify.dev/docs/api/app-bridge/previous-versions/app-bridge-from-npm/app-setup)
 - [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample+adminlink&type=code)
 
