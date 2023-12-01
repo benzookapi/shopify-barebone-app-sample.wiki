@@ -1,7 +1,7 @@
 # [Session Token (ID Token)](https://shopify.dev/docs/apps/auth/oauth/session-tokens)
 
 ## Basic usage of Session Token (ID Token)
-[Demo](https://github-production-user-asset-6210df.s3.amazonaws.com/899580/263045611-007a5cd3-8e54-40c9-acff-e92fac816f95.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20231201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20231201T052613Z&X-Amz-Expires=300&X-Amz-Signature=266c638a5b4e0bbea5d2cc9054662135136848bfaf7030d1194775a52365e84f&X-Amz-SignedHeaders=host&actor_id=899580&key_id=0&repo_id=586176785)
+![Demo](https://github-production-user-asset-6210df.s3.amazonaws.com/899580/263045611-007a5cd3-8e54-40c9-acff-e92fac816f95.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20231201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20231201T052613Z&X-Amz-Expires=300&X-Amz-Signature=266c638a5b4e0bbea5d2cc9054662135136848bfaf7030d1194775a52365e84f&X-Amz-SignedHeaders=host&actor_id=899580&key_id=0&repo_id=586176785)
 - [Dev. doc](https://shopify.dev/docs/api/app-bridge-library/reference/id-token)
 - [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample%20sessiontoken&type=code)
 
