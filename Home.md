@@ -64,9 +64,9 @@
 # [Web Pixels](https://shopify.dev/docs/apps/marketing/pixels)
 
 ## Sending checkout events to GA4 through their API
-[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/26c1954f-47bc-4335-9fd9-0829fc97200e)
+[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/d7c18ab7-e834-43d0-8c2f-31227ffea098)
 - [Dev. doc](https://shopify.dev/docs/api/pixels/customer-events)
-- [Get the code](https://github.com/benzookapi/shopify-barebone-app-sample/tree/main/extensions/my-web-pixel-ext)
+- [Get the code](./tree/main/extensions/my-web-pixel-ext)
 
 # [Post-purchase](https://shopify.dev/docs/apps/checkout/product-offers/post-purchase)
 
