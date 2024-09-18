@@ -103,8 +103,8 @@
 - [Dev. doc](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/attributes)
 - [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample+barebone_cart_attribute&type=code)
 
-### Note
-**Browser back doesn't work from checkout to cart page because it cashes the previous value in the cart page.**
+### TIPS
+***Note that browser back doesn't work from checkout to cart page because it cashes the previous value and not Shopify's issue.**
 
 # [Order Management](https://shopify.dev/docs/apps/fulfillment/order-management-apps)
 
