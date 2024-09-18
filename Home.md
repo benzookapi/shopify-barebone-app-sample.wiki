@@ -99,7 +99,7 @@
 - [Get the code](../blob/main/extensions/my-checkout-ui-ext)
 
 ## Set cart attributes in checkout in combination with Liquid and JavaScript in Theme App Extension
-[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/0936efde-b81a-44ef-876c-834271e62a02)
+[Demo](https://github.com/user-attachments/assets/215ea965-0fe7-4e17-a5c3-c3dea540f75f)
 - [Dev. doc](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/attributes)
 - [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample+barebone_cart_attribute&type=code)
 
