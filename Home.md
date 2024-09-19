@@ -98,7 +98,7 @@
 - [Dev. doc](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/checkoutapi#properties-propertydetail-applycartlineschange)
 - [Get the code](../blob/main/extensions/my-checkout-ui-ext)
 
-## Set cart attributes in Checkout UI Extension in combination with Liquid and JavaScript in Theme App Extension
+## Set cart attributes in checkout in combination with Liquid and JavaScript in theme
 [Demo](https://github.com/user-attachments/assets/25527156-93e2-4441-baee-bf020eb36e5b)
 - [Dev. doc](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/attributes)
 - [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample+barebone_cart_attribute&type=code)
