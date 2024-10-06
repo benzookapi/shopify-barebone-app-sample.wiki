@@ -1,8 +1,9 @@
 This document describes about how [Checkout UI Extensions](https://shopify.dev/docs/api/checkout-ui-extensions) get loaded and work in browsers as [Web Workers](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API), which helps you to integrate them effectively and avoid pitfalls of unexpected issues.
 
-## 1. Useful documents
+## 1. Resources
 - [Shopify developer site resources](https://shopify.dev/docs/api/checkout-ui-extensions#resources)
 - [Remote UI repository](https://github.com/Shopify/remote-dom/tree/remote-ui) (used by the extension internally)
+- [This sample app's code](../../extensions/my-checkout-ui-ext-2)
 
 ## 2. How Checkout UI Extensions work inside browsers
 
