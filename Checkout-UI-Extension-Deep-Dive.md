@@ -3,7 +3,7 @@ This document describes about how [Checkout UI Extensions](https://shopify.dev/d
 ## 1. Resources
 - [Shopify developer site resources](https://shopify.dev/docs/api/checkout-ui-extensions#resources)
 - [Remote UI repository](https://github.com/Shopify/remote-dom/tree/remote-ui) (used by the extension internally)
-- [This sample app's code](../tree/main/extensions/my-checkout-ui-ext-2)
+- [This sample app's code](../tree/main/extensions/my-checkout-ui-ext-2/src)
 
 ## 2. How Checkout UI Extensions work inside browsers
 
