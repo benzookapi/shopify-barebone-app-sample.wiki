@@ -1,3 +1,5 @@
+This document describes about how Checkout UI Extensions get loaded and work in browsers as WebWorkers, which helps you to integrate them effectively and avoid pitfalls of unexpected issues.
+
 
 
 
