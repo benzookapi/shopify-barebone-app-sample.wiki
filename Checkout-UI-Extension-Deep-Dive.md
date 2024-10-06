@@ -16,6 +16,7 @@ This document describes about how [Checkout UI Extensions](https://shopify.dev/d
 
 
 
+
 test
 
 ```mermaid
