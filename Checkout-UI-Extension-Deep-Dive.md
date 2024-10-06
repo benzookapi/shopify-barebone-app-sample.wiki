@@ -1,4 +1,4 @@
-This document describes about how [Checkout UI Extensions](https://shopify.dev/docs/api/checkout-ui-extensions) get loaded and work in browsers as WebWorkers, which helps you to integrate them effectively and avoid pitfalls of unexpected issues.
+This document describes about how [Checkout UI Extensions](https://shopify.dev/docs/api/checkout-ui-extensions) get loaded and work in browsers as [Web Workers](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API), which helps you to integrate them effectively and avoid pitfalls of unexpected issues.
 
 ## 1. Useful documents
 - [Shopify dev. site resources](https://shopify.dev/docs/api/checkout-ui-extensions#resources)
