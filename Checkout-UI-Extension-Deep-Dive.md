@@ -6,6 +6,8 @@ This document describes about how [Checkout UI Extensions](https://shopify.dev/d
 - [This sample app's code](../tree/main/extensions/my-checkout-ui-ext-2)
 
 ## 2. How Checkout UI Extensions work inside browsers
+Let's have a look at [this demo]() with [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) that accepts discount codes in [cart attributes](https://shopify.dev/docs/storefronts/themes/architecture/templates/cart#support-cart-notes-and-attributes) to apply them to checkout and change the code in checkout to put back to the cart attribute again, which means buyers can set discount codes in cart and checkout both.
+
 
 
 
