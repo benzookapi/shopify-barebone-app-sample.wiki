@@ -13,6 +13,9 @@ Let's have a look at [this demo]() that accepts discount codes in [cart attribut
 Checkout UI Extension's source codes + extension instances + Web Worker instances image
 </div>
 
+### 2-1. Source code file and extension target relations
+
+### 2-2. All code must be ready for multiple loading in reactive and asynchronous approaches
 
 
 
