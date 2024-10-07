@@ -10,7 +10,7 @@ Let's have a look at [this demo]() that accepts discount codes in [cart attribut
 
 <div align="center">
 <img width="1501" alt="Checkout-UI-Extension-architecture" src="https://github.com/user-attachments/assets/d6bb42a7-568f-4993-b66a-b4610e9ebefb">
-Checkout UI Extension's source code + extension + Web Worker relations
+Checkout UI Extension's source codes + extension instances + Web Worker instances image
 </div>
 
 
