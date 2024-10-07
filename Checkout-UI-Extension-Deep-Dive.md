@@ -4,7 +4,7 @@ This document describes about how [Checkout UI Extensions](https://shopify.dev/d
 - [Shopify developer site resources](https://shopify.dev/docs/api/checkout-ui-extensions#resources)
 - [Remote UI repository](https://github.com/Shopify/remote-dom/tree/remote-ui) (used by the extension internally)
 - [This sample app's code](../tree/main/extensions/my-checkout-ui-ext-2)
-- [Web Worker](https://developer.mozilla.org/en-US/docs/Web/API/Worker) (postMessage() is used by Remote UI above)
+- [Worker in Web Worker API](https://developer.mozilla.org/en-US/docs/Web/API/Worker) (postMessage() is used by Remote UI above)
 
 ## 2. How Checkout UI Extensions work inside
 Let's have a look at [this demo]() that accepts discount codes in [cart attributes](https://shopify.dev/docs/storefronts/themes/architecture/templates/cart#support-cart-notes-and-attributes) to apply to checkout and change the code in checkout to put back to the cart attribute again, which means buyers can set discount codes in cart and checkout both. This demo also renders the metafields of shop and line items used by [this demo](../wiki#provide-the-same-upsell-and-review-as-post-purchase-with-ip-address-blocking) and **outputs many same console logs and shows the same code as [the extension source one](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) in a Web Worker instance**, which gives you a hint of understanding how Checkout UI Extensions work inside.
