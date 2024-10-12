@@ -22,6 +22,19 @@ Checkout UI Extension's source codes + extension instances + Web Worker instance
 ### 2-1. Source code file and extension target relations
 The following diagram shows the relationship among extension, source code and extension targets. **In an extension, a target can have a single source code (module) only but the source codes are assembled to a single Web Worker corresponding to the extension.**
 
+```mermaid
+---
+config:
+  look: handDrawn
+  theme: neutral
+---
+flowchart LR
+  A[Start] --> B{Decision}
+  B -->|Yes| C[Continue]
+  B -->|No| D[Stop]
+
+```
+
 ### 2-2. All code must be ready for multiple loading in reactive and asynchronous approaches
 
 
@@ -33,17 +46,3 @@ The following diagram shows the relationship among extension, source code and ex
 
 
 
-test
-
-```mermaid
-gantt
-dateFormat  YYYY-MM-DD
-title Adding GANTT diagram to mermaid
-excludes weekdays 2014-01-10
-
-section A section
-Completed task            :done,    des1, 2014-01-06,2014-01-08
-Active task               :active,  des2, 2014-01-09, 3d
-Future task               :         des3, after des2, 5d
-Future task2               :         des4, after des3, 5d
-```
