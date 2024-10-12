@@ -44,23 +44,21 @@ flowchart LR
     srcD(src/D.jsx)
     srcE(src/E.jsx)
   end
-
-  
   
   subgraph Targets
-    t2(purchase.checkout.contact.render-after)
-    t1(purchase.checkout.block.render)    
+    t1(purchase.checkout.contact.render-after)
+    t2(purchase.checkout.block.render)    
     t3(purchase.checkout.actions.render-before)
   end
 
 
-srcA --> t1
-srcA -.->|❌| t2
-srcB --> t2
+srcA --> t2
+srcA -.->|❌| t1
+srcB --> t1
 srcC --> t3
 
-srcD --> t1
-srcE --> t2
+srcD --> t2
+srcE --> t1
 
 
 ```
