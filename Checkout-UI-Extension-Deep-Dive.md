@@ -46,9 +46,9 @@ flowchart LR
   end
   
   subgraph Targets
-    tS1(purchase.checkout.contact.render-after, Static)
-    tD(purchase.checkout.block.render, Dynamic)    
-    tS2(purchase.checkout.actions.render-before, Static)
+    tS1(Static 1: purchase.checkout.contact.render-after)
+    tD(Dynamic: purchase.checkout.block.render)    
+    tS2(Static 2: purchase.checkout.actions.render-before)
   end
 
 
