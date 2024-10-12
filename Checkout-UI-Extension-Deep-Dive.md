@@ -29,7 +29,7 @@ config:
   elk:
     mergeEdges: true
     nodePlacementStrategy: NETWORK_SIMPLEX
-  look: classic
+  look: handDrawn
   theme: default
 ---
 flowchart LR
