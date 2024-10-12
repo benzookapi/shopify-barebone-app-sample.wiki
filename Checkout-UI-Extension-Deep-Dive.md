@@ -56,7 +56,7 @@ flowchart LR
   end
 
   subgraph WW2["Web Worker of Extension 2"]
-    srcW1(456/yyy.js)
+    srcW2(456/yyy.js)
   end
 
 
