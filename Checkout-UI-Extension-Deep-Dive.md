@@ -28,7 +28,7 @@ config:
   look: handDrawn
   theme: neutral
 ---
-graph LR
+graph TD
   subgraph Extension 1
     srcA(src/A.jsx)
     srcB(src/B.jsx)
@@ -40,7 +40,19 @@ graph LR
     srcE(src/E.jsx)
   end
 
-srcA --> t1(purchase.checkout.block.render)
+  subgraph Targets
+    t1(purchase.checkout.block.render)
+    t2(purchase.checkout.contact.render-after)
+    t3(purchase.checkout.actions.render-before)
+  end
+
+
+srcA --> t1
+srcB --> t2
+srcC --> t3
+
+srcD --> t1
+srcE --> t2
 
 
 ```
