@@ -32,7 +32,7 @@ config:
   look: classic
   theme: default
 ---
-graph LR
+flowchart LR
 
   subgraph Extension 1
     srcA(src/A.jsx)
