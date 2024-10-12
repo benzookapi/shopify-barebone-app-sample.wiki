@@ -45,7 +45,7 @@ flowchart LR
     srcS3(src/Static3.jsx)
   end
   
-  subgraph Targets
+  subgraph Checkout Targets
     tS1(Static 1: purchase.checkout.contact.render-after)
     tD(Dynamic: purchase.checkout.block.render)    
     tS2(Static 2: purchase.checkout.actions.render-before)
