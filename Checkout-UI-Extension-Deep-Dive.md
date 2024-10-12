@@ -27,7 +27,7 @@ The following diagram shows the relationship among extension, source code and ex
 config:
   layout: elk
   look: handDrawn
-  theme: dark
+  theme: neutral
 ---
 graph LR
 
