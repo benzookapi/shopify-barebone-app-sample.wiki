@@ -29,7 +29,7 @@ config:
   theme: neutral
 ---
 graph LR
-  subgraph EX
+  subgraph Extension 1
     src(src/A.jsx)
 
   end
