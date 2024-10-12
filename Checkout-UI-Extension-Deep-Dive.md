@@ -74,6 +74,10 @@ EX1 ==> WW1
 
 EX2 ==> WW2
 
+classDef extension fill:#3B1,stroke:#391,stroke-width:8px
+
+class E1 extension
+
 ```
 
 ### 2-2. All code must be ready for multiple loading in reactive and asynchronous approaches
