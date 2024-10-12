@@ -34,12 +34,12 @@ config:
 ---
 flowchart LR
 
-  subgraph EX1["Extension 1"]
+  subgraph EX1["Extension 2"]
     srcD1(src/Buzz.jsx)
     srcS1(src/Fizz.jsx)
   end
 
-  subgraph EX2["Extension 2"]
+  subgraph EX2["Extension 1"]
     srcD2(src/Hello.jsx)
     srcS2(src/Hoge.jsx)
     srcS3(src/World.jsx)
@@ -51,11 +51,11 @@ flowchart LR
     tS2(Static 2: purchase.checkout.actions.render-before)
   end
 
-  subgraph WW1["Web Worker of Extension 1"]
+  subgraph WW1["Web Worker of Extension 2"]
     srcW1(123/xxx.js)
   end
 
-  subgraph WW2["Web Worker of Extension 2"]
+  subgraph WW2["Web Worker of Extension 1"]
     srcW2(456/yyy.js)
   end
 
