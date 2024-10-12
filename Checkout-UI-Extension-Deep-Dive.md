@@ -46,20 +46,20 @@ flowchart LR
   end
   
   subgraph Targets
-    t1(purchase.checkout.contact.render-after)
-    t2(purchase.checkout.block.render)    
-    t3(purchase.checkout.actions.render-before)
+    tS1(purchase.checkout.contact.render-after, Static)
+    tD(purchase.checkout.block.render, Dynamic)    
+    tS2(purchase.checkout.actions.render-before, Static)
   end
 
 
-srcA --> t2
-srcB --> t1
-srcC --> t3
-srcA -.->|❌| t1
+srcA --> tD
+srcB --> tS1
+srcC --> tS2
+srcA -.->|❌| tS1
 
-srcD --> t2
-srcE --> t1
-srcE -.->|❌| t2
+srcD --> tD
+srcE --> tS1
+srcE -.->|❌| tS2
 
 
 ```
