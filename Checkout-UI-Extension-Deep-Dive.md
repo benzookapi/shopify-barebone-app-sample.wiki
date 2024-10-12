@@ -35,8 +35,8 @@ config:
 flowchart LR
 
   subgraph Extension 1
-    srcD1(src/Extension1-1.jsx)
-    srcS1(src/Extension1-2.jsx)
+    srcD1(src/Extension1-A.jsx)
+    srcS1(src/Extension1-B.jsx)
   end
 
   subgraph Extension 2
