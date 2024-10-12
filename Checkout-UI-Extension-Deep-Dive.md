@@ -52,12 +52,12 @@ flowchart LR
   end
 
 
-srcA --> tD
+srcA ==> tD
 srcB --> tS1
 srcC --> tS2
 srcA -.->|❌| tS1
 
-srcD --> tD
+srcD ==> tD
 srcE --> tS1
 srcE -.->|❌| tS2
 
