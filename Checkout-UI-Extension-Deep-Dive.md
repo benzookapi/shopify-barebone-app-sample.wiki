@@ -28,10 +28,11 @@ config:
   look: handDrawn
   theme: neutral
 ---
-flowchart LR
-  A[Start] --> B{Decision}
-  B -->|Yes| C[Continue]
-  B -->|No| D[Stop]
+graph LR
+  subgraph EX
+    src(src/A.jsx)
+
+  end
 
 ```
 
