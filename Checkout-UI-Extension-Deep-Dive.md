@@ -48,8 +48,8 @@ flowchart LR
   
   
   subgraph Targets
-    t1(purchase.checkout.block.render)
     t2(purchase.checkout.contact.render-after)
+    t1(purchase.checkout.block.render)    
     t3(purchase.checkout.actions.render-before)
   end
 
