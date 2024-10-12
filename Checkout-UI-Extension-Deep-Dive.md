@@ -52,7 +52,7 @@ flowchart LR
   end
 
   subgraph Web Worker of Extension 1
-    srcW1(***/***.js)
+    ***/***.js@{shape: docs}
   end
 
 
