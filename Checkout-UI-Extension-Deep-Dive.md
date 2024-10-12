@@ -58,6 +58,7 @@ srcB --> t1
 srcC --> t3
 
 srcD --> t2
+srcD -.->|❌| t1
 srcE --> t1
 
 
