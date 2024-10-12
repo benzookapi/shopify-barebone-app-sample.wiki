@@ -86,6 +86,7 @@ class WW1 extension
 class WW2 extension
 class srcD1 source
 class srcS1 source
+class srcD2 source
 class srcS2 source
 class srcS3 source
 class srcW1 worker
