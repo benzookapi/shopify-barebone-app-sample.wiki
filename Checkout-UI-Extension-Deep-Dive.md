@@ -25,15 +25,9 @@ The following diagram shows the relationship among extension, source code and ex
 ```mermaid
 ---
 config:
-  look: handDrawn
-  theme: neutral
+  
 ---
 graph LR
-
-  subgraph Extension 2
-    srcD(src/D.jsx)
-    srcE(src/E.jsx)
-  end
 
   subgraph Extension 1
     srcA(src/A.jsx)
@@ -41,6 +35,10 @@ graph LR
     srcC(src/C.jsx)
   end
 
+  subgraph Extension 2
+    srcD(src/D.jsx)
+    srcE(src/E.jsx)
+  end
   
   subgraph Targets
     t1(purchase.checkout.block.render)
