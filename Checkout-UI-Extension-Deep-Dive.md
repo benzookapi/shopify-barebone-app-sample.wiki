@@ -35,14 +35,14 @@ config:
 flowchart LR
 
   subgraph Extension 1
-    srcA(src/A.jsx)
-    srcB(src/B.jsx)
+    srcD1(src/Dynamic1.jsx)
+    srcS1(src/Static1.jsx)
   end
 
   subgraph Extension 2
-    srcC(src/C.jsx)
-    srcD(src/D.jsx)
-    srcE(src/E.jsx)
+    srcD2(src/Dynamic2.jsx)
+    srcS2(src/Static2.jsx)
+    srcD3(src/Static3.jsx)
   end
   
   subgraph Targets
@@ -52,14 +52,14 @@ flowchart LR
   end
 
 
-srcA --> tD
-srcB --> tS1
-srcC --> tS2
-srcA -.->|❌| tS1
+srcD1 --> tD
+srcS1 --> tS1
+srcS2 --> tS2
+srcD1 -.->|❌| tS1
 
-srcD --> tD
-srcE --> tS1
-srcE -.->|❌| tS2
+srcD2 --> tD
+srcS3 --> tS1
+srcS3 -.->|❌| tS2
 
 
 ```
