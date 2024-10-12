@@ -77,7 +77,7 @@ EX2 ==> WW2
 classDef extension stroke-width:4px
 classDef worker fill:#FFFFFF
 classDef static fill:#FFC0CB
-classDef dynamic fill:#A5A5FF
+classDef dynamic fill:#BFBFFF
 
 class EX1 extension
 class EX2 extension
