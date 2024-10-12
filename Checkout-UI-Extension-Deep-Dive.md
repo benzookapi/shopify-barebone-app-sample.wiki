@@ -40,9 +40,9 @@ flowchart LR
   end
 
   subgraph Extension 2
-    srcD2(src/Dynamic2.jsx)
-    srcS2(src/Static2.jsx)
-    srcS3(src/Static3.jsx)
+    srcD2(src/World.jsx)
+    srcS2(src/Hoge.jsx)
+    srcS3(src/Hello.jsx)
   end
   
   subgraph Checkout Targets
