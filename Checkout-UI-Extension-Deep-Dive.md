@@ -31,15 +31,15 @@ config:
 ---
 graph LR
 
-  subgraph Extension 2
-    srcD(src/D.jsx)
-    srcE(src/E.jsx)
-  end
-
   subgraph Extension 1
     srcA(src/A.jsx)
     srcB(src/B.jsx)
+  end
+
+  subgraph Extension 2
     srcC(src/C.jsx)
+    srcD(src/D.jsx)
+    srcE(src/E.jsx)
   end
 
   
