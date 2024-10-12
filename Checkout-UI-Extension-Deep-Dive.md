@@ -8,7 +8,7 @@ This document describes about how [Checkout UI Extensions](https://shopify.dev/d
 
 ## 2. How Checkout UI Extensions work inside
 Let's have a look at the following demo that accepts discount codes in [cart attributes](https://shopify.dev/docs/storefronts/themes/architecture/templates/cart#support-cart-notes-and-attributes) to apply to checkout and change them in checkout to put back to the cart attribute again, which means buyers can set discount codes in cart and checkout both. 
-This demo also renders the metafields of shop and line items used by [this demo](../wiki#provide-the-same-upsell-and-review-as-post-purchase-with-ip-address-blocking) and **outputs many console log lines until their values get retrieved, and also shows the same code as [their source code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) in a Web Worker instance**, which gives you a hint of understanding how Checkout UI Extensions work inside.
+This demo also renders the metafields of shop and line items used by [this demo](../wiki#provide-the-same-upsell-and-review-as-post-purchase-with-ip-address-blocking) and **outputs many console log lines until their values get retrieved, and also shows the same code as [the source](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) in a Web Worker instance**, which gives you a hint of understanding how Checkout UI Extensions work inside.
 
 [Demo](https://github.com/user-attachments/assets/7f6c85a9-e317-42db-9ea2-ab567eb587d7)
 
@@ -20,6 +20,7 @@ Checkout UI Extension's source codes + extension instances + Web Worker instance
 </div>
 
 ### 2-1. Source code file and extension target relations
+The following diagram shows the relationship among extension, source code and extension targets. **In an extension, a target can have a single source code (module) only but the source codes are assembled to a single Web Worker corresponding to the extension.**
 
 ### 2-2. All code must be ready for multiple loading in reactive and asynchronous approaches
 
