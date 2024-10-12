@@ -35,8 +35,8 @@ config:
 flowchart LR
 
   subgraph Extension 1
-    srcD1(src/Extension1-Fizz.jsx)
-    srcS1(src/Extension1-Buzz.jsx)
+    srcD1(src/Extension1-Buzz.jsx)
+    srcS1(src/Extension1-Fizz.jsx)
   end
 
   subgraph Extension 2
