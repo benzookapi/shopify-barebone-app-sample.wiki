@@ -36,8 +36,8 @@ graph LR
   end
 
   subgraph Extension 2
-    srcA(src/D.jsx)
-    srcB(src/E.jsx)
+    srcD(src/D.jsx)
+    srcE(src/E.jsx)
   end
 
 ```
