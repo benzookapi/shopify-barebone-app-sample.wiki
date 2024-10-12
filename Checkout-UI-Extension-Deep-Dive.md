@@ -42,7 +42,7 @@ flowchart LR
   subgraph Extension 2
     srcD2(src/Dynamic2.jsx)
     srcS2(src/Static2.jsx)
-    srcD3(src/Static3.jsx)
+    srcS3(src/Static3.jsx)
   end
   
   subgraph Targets
