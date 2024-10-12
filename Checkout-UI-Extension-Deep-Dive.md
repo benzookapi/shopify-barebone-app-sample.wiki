@@ -53,13 +53,13 @@ flowchart LR
 
 
 srcA --> t2
-srcA -.->|❌| t1
 srcB --> t1
 srcC --> t3
+srcA -.->|❌| t1
 
 srcD --> t2
-srcD -.->|❌| t1
 srcE --> t1
+srcE -.->|❌| t2
 
 
 ```
