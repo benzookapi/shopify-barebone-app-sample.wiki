@@ -51,6 +51,10 @@ flowchart LR
     tS2(Static 2: purchase.checkout.actions.render-before)
   end
 
+  subgraph Web Worker of Extension 1
+    srcW1@{shape: docs}(***/***.js)
+  end
+
 
 srcD1 --> tD
 srcS1 --> tS1
