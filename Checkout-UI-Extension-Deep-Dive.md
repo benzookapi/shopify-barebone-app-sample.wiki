@@ -25,7 +25,9 @@ The following diagram shows the relationship among extension, source code and ex
 ```mermaid
 ---
 config:
-  
+  layout: elk
+  look: handDrawn
+  theme: dark
 ---
 graph LR
 
