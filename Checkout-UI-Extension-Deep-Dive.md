@@ -28,7 +28,7 @@ config:
   look: handDrawn
   theme: neutral
 ---
-graph TD
+graph LR
   subgraph Extension 1
     srcA(src/A.jsx)
     srcB(src/B.jsx)
