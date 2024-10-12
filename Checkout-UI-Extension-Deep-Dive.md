@@ -25,7 +25,10 @@ The following diagram shows the relationship among extension, source code and ex
 ```mermaid
 ---
 config:
-  layout: dagre
+  layout: elk
+  elk:
+    mergeEdges: true
+    nodePlacementStrategy: NETWORK_SIMPLEX
   look: classic
   theme: default
 ---
