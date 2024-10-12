@@ -77,6 +77,7 @@ EX2 ==> WW2
 classDef extension stroke-width:4px
 classDef worker fill:#FFFFFF
 classDef static fill:#FFC0CB
+classDef dynamic fill:#A5A5FF
 
 class EX1 extension
 class EX2 extension
@@ -86,6 +87,7 @@ class srcW1 worker
 class srcW2 worker
 class tS1 static
 class tS2 static
+class tD dynamic
 
 ```
 
