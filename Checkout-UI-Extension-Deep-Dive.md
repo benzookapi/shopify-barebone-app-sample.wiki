@@ -36,7 +36,7 @@ flowchart LR
 
   subgraph EX1["Extension 2"]
     srcD1(src/Fizz.jsx)
-    srcS1(src/Buzz)
+    srcS1(src/Buzz.jsx)
   end
 
   subgraph EX2["Extension 1"]
@@ -46,9 +46,9 @@ flowchart LR
   end
   
   subgraph TG1["Checkout Targets"]
-    tS1(Static: purchase.checkout.contact.render-after)
+    tS1(Static: purchase.checkout.actions.render-before)
     tD(Dynamic: purchase.checkout.block.render)    
-    tS2(Static: purchase.checkout.actions.render-before)
+    tS2(Static: purchase.checkout.contact.render-after)
   end
 
   subgraph WW1["Web Worker of Extension 2"]
