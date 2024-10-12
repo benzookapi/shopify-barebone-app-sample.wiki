@@ -52,7 +52,7 @@ graph LR
 
 
 srcA --> t1
-srcA -.- X -.-> t2
+srcA -. X -> t2
 srcB --> t2
 srcC --> t3
 
