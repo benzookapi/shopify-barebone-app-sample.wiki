@@ -52,7 +52,7 @@ flowchart LR
   end
 
   subgraph Web Worker of Extension 1
-    srcW1@{ shape: docs, label: "xxx/yyy.js"}
+    A@{ shape: docs, label: "xxx/yyy.js"}
   end
 
 
