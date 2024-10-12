@@ -40,9 +40,9 @@ flowchart LR
   end
 
   subgraph Extension 2
-    srcD2(src/Hello)
+    srcD2(src/Hello.jsx)
     srcS2(src/Hoge.jsx)
-    srcS3(src/World)
+    srcS3(src/World.jsx)
   end
   
   subgraph Checkout Targets
