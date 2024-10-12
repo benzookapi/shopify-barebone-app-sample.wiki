@@ -65,7 +65,7 @@ srcS2 --> tS1
 srcS3 --> tS2
 srcS3 -.->|❌| tD
 
-Extension 1 --> Web Worker of Extension 1
+"Extension 1" --> "Web Worker of Extension 1"
 
 ```
 
