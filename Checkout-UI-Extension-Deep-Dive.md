@@ -34,24 +34,24 @@ config:
 ---
 flowchart LR
 
-  subgraph Extension 1
+  subgraph EX1["Extension 1"]
     srcD1(src/Buzz.jsx)
     srcS1(src/Fizz.jsx)
   end
 
-  subgraph Extension 2
+  subgraph EX2["Extension 2"]
     srcD2(src/Hello.jsx)
     srcS2(src/Hoge.jsx)
     srcS3(src/World.jsx)
   end
   
-  subgraph Checkout Targets
+  subgraph TG1["Checkout Targets"]
     tS1(Static 1: purchase.checkout.contact.render-after)
     tD(Dynamic: purchase.checkout.block.render)    
     tS2(Static 2: purchase.checkout.actions.render-before)
   end
 
-  subgraph Web Worker of Extension 1
+  subgraph WW1["Web Worker of Extension 1"]
     srcW1(xxx/yyy.js)
   end
 
@@ -65,7 +65,7 @@ srcS2 --> tS1
 srcS3 --> tS2
 srcS3 -.->|❌| tD
 
-"Extension 1" --> "Web Worker of Extension 1"
+EX1 --> WW1
 
 ```
 
