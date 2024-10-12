@@ -59,7 +59,7 @@ srcD1 -.->|❌| tS1
 srcD2 --> tD
 srcS2 --> tS1
 srcS3 --> tS2
-srcS3 -.->|❌| tS1
+srcS3 -.->|❌| tD
 
 
 ```
