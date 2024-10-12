@@ -76,7 +76,8 @@ EX2 ==> WW2
 
 classDef extension stroke-width:4px
 
-class EX1, EX2 extension
+class EX1 extension
+class EX2 extension
 
 ```
 
