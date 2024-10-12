@@ -54,12 +54,12 @@ flowchart LR
 
 srcD1 --> tD
 srcS1 --> tS1
-srcS2 --> tS2
 srcD1 -.->|❌| tS1
 
 srcD2 --> tD
-srcS3 --> tS1
-srcS3 -.->|❌| tS2
+srcS2 --> tS1
+srcS3 --> tS2
+srcS3 -.->|❌| tS1
 
 
 ```
