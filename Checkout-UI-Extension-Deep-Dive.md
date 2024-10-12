@@ -74,7 +74,7 @@ EX1 ==> WW1
 
 EX2 ==> WW2
 
-classDef extension stroke-width:1%
+classDef extension stroke-width:4px
 
 class EX1 extension
 
