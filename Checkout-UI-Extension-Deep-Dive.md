@@ -70,6 +70,9 @@ srcS2 --> tS1
 srcS3 --> tS2
 srcS3 -.->|❌| tD
 
+tD --> srcW1
+tS1 --> srcW1
+
 EX1 ==> WW1
 
 EX2 ==> WW2
