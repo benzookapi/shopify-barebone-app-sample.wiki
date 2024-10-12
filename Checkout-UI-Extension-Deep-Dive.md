@@ -40,6 +40,9 @@ graph LR
     srcE(src/E.jsx)
   end
 
+srcA --> t1(purchase.checkout.block.render)
+
+
 ```
 
 ### 2-2. All code must be ready for multiple loading in reactive and asynchronous approaches
