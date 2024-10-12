@@ -70,9 +70,9 @@ srcS2 --> tS1
 srcS3 --> tS2
 srcS3 -.->|❌| tD
 
-EX1 --> WW1
+EX1 ==> WW1
 
-EX2 --> WW2
+EX2 ==> WW2
 
 ```
 
