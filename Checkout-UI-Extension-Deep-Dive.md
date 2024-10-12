@@ -52,7 +52,11 @@ flowchart LR
   end
 
   subgraph WW1["Web Worker of Extension 1"]
-    srcW1(xxx/yyy.js)
+    srcW1(123/xxx.js)
+  end
+
+  subgraph WW2["Web Worker of Extension 2"]
+    srcW1(456/yyy.js)
   end
 
 
@@ -66,6 +70,8 @@ srcS3 --> tS2
 srcS3 -.->|❌| tD
 
 EX1 --> WW1
+
+EX2 --> WW2
 
 ```
 
