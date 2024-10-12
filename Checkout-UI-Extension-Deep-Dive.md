@@ -35,14 +35,14 @@ config:
 flowchart LR
 
   subgraph Extension 1
-    srcD1(src/Extension1-Buzz.jsx)
-    srcS1(src/Extension1-Fizz.jsx)
+    srcD1(src/Buzz.jsx)
+    srcS1(src/Fizz.jsx)
   end
 
   subgraph Extension 2
-    srcD2(src/World.jsx)
+    srcD2(src/Hello)
     srcS2(src/Hoge.jsx)
-    srcS3(src/Hello.jsx)
+    srcS3(src/World)
   end
   
   subgraph Checkout Targets
