@@ -14,7 +14,7 @@ Let's have a look at the following demo that accepts discount codes in [cart att
 
 This demo also renders the metafields of shop and line items used by [this demo](../wiki#provide-the-same-upsell-and-review-as-post-purchase-with-ip-address-blocking) and **outputs many same console logs and shows the same code as [the extension source one](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) in a Web Worker instance**, which gives you a hint of understanding how Checkout UI Extensions work inside.
 
-The diagram below is the extension overview showing the relationship among extension source code, its instance, and Web Worker instances.
+The following diagram is the overview showing the relationship among extension source code, its instance, and Web Worker instances based on the behavior above.
 
 <div align="center">
 <img width="1501" alt="Checkout-UI-Extension-architecture" src="https://github.com/user-attachments/assets/d6bb42a7-568f-4993-b66a-b4610e9ebefb">
