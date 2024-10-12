@@ -75,9 +75,14 @@ EX1 ==> WW1
 EX2 ==> WW2
 
 classDef extension stroke-width:4px
+classDef worker fill:#FFFFFF
 
 class EX1 extension
 class EX2 extension
+class WW1 extension
+class WW2 extension
+class srcW1 worker
+class srcW2 worker
 
 ```
 
