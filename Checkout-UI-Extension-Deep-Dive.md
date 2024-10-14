@@ -73,9 +73,9 @@ srcS2 -.->|❌| tD
 
 tD --> srcW1 
 tS1 --> srcW1
+tS2 --> srcW1
 tD --> srcW2
 tS1 --> srcW2
-tS2 --> srcW2
 
 EX1 ==> WW1
 
