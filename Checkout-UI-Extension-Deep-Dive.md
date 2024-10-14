@@ -65,6 +65,7 @@ flowchart LR
 
 srcD1 --> tD
 srcS1 --> tS1
+srcS1 --> tS2
 srcD1 -.->|❌| tS1
 
 srcD2 --> tD
