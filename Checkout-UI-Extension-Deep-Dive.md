@@ -29,8 +29,8 @@ The following diagram shows the relationship among extension, source code and ex
 config:
   layout: elk
   elk:
-    mergeEdges: true
-    nodePlacementStrategy: default
+    mergeEdges: false
+    nodePlacementStrategy: LINEAR_SEGMENTS
   look: default
   theme: default
 ---
