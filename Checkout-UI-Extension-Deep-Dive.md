@@ -19,7 +19,7 @@ The following diagram is the overview showing the relationship among extension s
 
 </div>
 
-_*NOTE THAT the Web Worker mapping above is just an image, the actual file mapping and assembling differs based on the timing and how extensions are set in the checkout editor, etc._
+_*NOTE THAT the Web Worker mapping above is just an image, the actual file mapping and assembling structure differs based on the timing and how extensions are set in the checkout editor, etc._
 
 ### 2-1. Source code file and extension target relations
 The following diagram shows the relationship among extension, source code and extension targets. In an extension, a target can have a single source code (to be more accurate, single `function` to register) only and the source codes (functions) are assembled to a single Web Worker for the extension.
@@ -37,7 +37,7 @@ config:
 flowchart LR
 
   subgraph EX1["Extension 2"]
-    srcD1(src/Fizz.jsx)
+    srcD1(src/Fizz.jsx<br/>Extension())
     srcS1(src/Buzz.jsx)
   end
 
