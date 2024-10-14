@@ -42,9 +42,8 @@ flowchart LR
   end
 
   subgraph EX2["Extension 1"]
-    srcD2(src/Print.jsx<br/>Func A)
-    srcS2(src/Hello.jsx<br/>Func B)
-    srcS3(src/World.jsx<br/>Func C)
+    srcD2(src/Hello.jsx<br/>Func A)
+    srcS2(src/World.jsx<br/>Func B)
   end
   
   subgraph TG1["Checkout Targets"]
@@ -58,7 +57,7 @@ flowchart LR
   end
 
   subgraph WW2["Web Worker of Extension 1"]
-    srcW2(123/xxx.js<br/>Print.Func A<br/>Hello.Func B<br/>World.Func C)
+    srcW2(123/xxx.js<br/>Hello.Func A<br/>World.Func B)
   end
 
 
@@ -70,8 +69,7 @@ srcD1 -.->|❌| tS1
 
 srcD2 --> tD
 srcS2 --> tS1
-srcS3 --> tS2
-srcS3 -.->|❌| tD
+srcS2 -.->|❌| tD
 
 tD --> srcW1 
 tS1 --> srcW1
@@ -98,7 +96,6 @@ class srcD1 source
 class srcS1 source
 class srcD2 source
 class srcS2 source
-class srcS3 source
 class srcW1 worker
 class srcW2 worker
 class tS1 static
