@@ -103,6 +103,9 @@ class tD dynamic
 
 ```
 
+#### TIPS
+aa
+
 ### 2-2. All code must be ready for multiple loading in reactive and asynchronous approaches
 
 
