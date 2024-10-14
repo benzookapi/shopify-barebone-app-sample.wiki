@@ -104,6 +104,7 @@ class tD dynamic
 ```
 - You can check separated functions in separated source files (in the `Hello.jsx` / `World.jsx` case above) in [these extension codes](../tree/main/extensions/my-checkout-ui-ext/src) with [this configuration file](../tree/main/extensions/my-checkout-ui-ext/shopify.extension.toml). 
 - You can check separated functions in a single file (in the `Buzz.jsx` case above) in [this extension code](../tree/main/extensions/my-checkout-ui-ext-2/src) with [this configuration file](../tree/main/extensions/my-checkout-ui-ext-2/shopify.extension.toml). 
+- If you set duplicated source codes (functions) to a single target in the configuration file, `shopify app deploy` command produces the error with this message: `Duplicate targets found: purchase.checkout.block.render                                                                           Extension point targets must be unique`
 
 #### How to create a common (shared) code among functions
 aa
