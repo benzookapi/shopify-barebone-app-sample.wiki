@@ -38,7 +38,7 @@ flowchart LR
 
   subgraph EX1["Extension 2"]
     srcD1(src/Fizz.jsx<br/>Func A)
-    srcS1(src/Buzz.jsx<br/>Func A)
+    srcS1(src/Buzz.jsx<br/>Func B<br/>Func C)
   end
 
   subgraph EX2["Extension 1"]
@@ -54,7 +54,7 @@ flowchart LR
   end
 
   subgraph WW1["Web Worker of Extension 2"]
-    srcW1(456/yyy.js)
+    srcW1(456/yyy.js<br/>Func A<br/>Func B<br/>Func C)
   end
 
   subgraph WW2["Web Worker of Extension 1"]
