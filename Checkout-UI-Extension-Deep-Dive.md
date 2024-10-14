@@ -3,8 +3,8 @@ This document describes about how [Checkout UI Extensions](https://shopify.dev/d
 ## 1. Resources before deep dive
 - [Shopify developer site resources](https://shopify.dev/docs/api/checkout-ui-extensions#resources)
 - [Remote UI repository](https://github.com/Shopify/remote-dom/tree/remote-ui) (used by the extension internally)
-- [This sample app's code](../tree/main/extensions/my-checkout-ui-ext-2)
 - [Worker in Web Worker API](https://developer.mozilla.org/en-US/docs/Web/API/Worker) (postMessage() is used by Remote UI above)
+- [This sample app's code](../tree/main/extensions/my-checkout-ui-ext-2)
 
 ## 2. How Checkout UI Extensions work inside
 Let's have a look at the following demo that accepts discount codes in [cart attributes](https://shopify.dev/docs/storefronts/themes/architecture/templates/cart#support-cart-notes-and-attributes) to apply to checkout and change them in checkout to put back to the cart attribute, which means buyers can set discount codes in cart and checkout both. 
