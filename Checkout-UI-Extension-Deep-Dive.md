@@ -20,7 +20,7 @@ Checkout UI Extension's source codes + extension instances + Web Worker instance
 </div>
 
 ### 2-1. Source code file and extension target relations
-The following diagram shows the relationship among extension, source code and extension targets. **In an extension, a target can have a single source code (module) only but the source codes are assembled to a single Web Worker corresponding to the extension.**
+The following diagram shows the relationship among extension, source code and extension targets. **In an extension, a target can have a single source code (to be more accurate, single `function` to register) only but the source codes (functions) are assembled to a single Web Worker for the extension.**
 
 ```mermaid
 ---
