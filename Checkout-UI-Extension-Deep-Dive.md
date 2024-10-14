@@ -37,7 +37,7 @@ config:
 flowchart LR
 
   subgraph EX1["Extension 2"]
-    srcD1(src/Fizz.jsx<br/>Extension\(\))
+    srcD1(src/Fizz.jsx<br/>Func A)
     srcS1(src/Buzz.jsx)
   end
 
