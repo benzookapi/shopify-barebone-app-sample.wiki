@@ -58,7 +58,7 @@ flowchart LR
   end
 
   subgraph WW2["Web Worker of Extension 1"]
-    srcW2(123/xxx.js)
+    srcW2(123/xxx.js<br/>Print.Func A<br/>Hello.Func B<br/>World.Func C)
   end
 
 
