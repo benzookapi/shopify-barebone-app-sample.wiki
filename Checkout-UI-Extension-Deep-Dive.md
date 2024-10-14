@@ -102,9 +102,10 @@ class tS2 static
 class tD dynamic
 
 ```
+- You can check separated functions in separated source files (in the `Hello.jsx` / `World.jsx` case above) in this extension codes with this configuration file. 
+- You can check separated functions in the same file (in the `Buzz.jsx` case above) in this extension codes with this configuration file. 
 
-
-#### How to create a common (shared) 
+#### How to create a common (shared) code among functions
 aa
 
 ### 2-2. All code must be ready for multiple loading in reactive and asynchronous approaches
