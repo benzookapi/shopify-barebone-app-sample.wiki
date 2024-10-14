@@ -111,9 +111,8 @@ class tD dynamic
 - Among _multiple source files_ (in the `Hello.jsx` + `World.jsx` case above), create a separated file to be imported by each source file to be called by each registered function (you can check `commonFuncExternal` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx))
 
 ### 2-2. All code must be ready for multiple loading in reactive and asynchronous approaches
-
-
-
+Extension codes which run when the buyer enters checkout flow (`Func-A`, `Func-B`, `Func-C` above) are supposed to be **executed (called)  multiple times** in the following cases.
+1. Retrieving data with some delay such as _Metafields_ (The first loading returns the empty in metafields and the extension function get called multiple times until it gets the value)
 
 
 
