@@ -7,7 +7,7 @@ This document describes about how [Checkout UI Extensions](https://shopify.dev/d
 - [Worker in Web Worker API](https://developer.mozilla.org/en-US/docs/Web/API/Worker) (postMessage() is used by Remote UI above)
 
 ## 2. How Checkout UI Extensions work inside
-Let's have a look at the following demo that accepts discount codes in [cart attributes](https://shopify.dev/docs/storefronts/themes/architecture/templates/cart#support-cart-notes-and-attributes) to apply to checkout and change them in checkout to put back to the cart attribute again, which means buyers can set discount codes in cart and checkout both. 
+Let's have a look at the following demo that accepts discount codes in [cart attributes](https://shopify.dev/docs/storefronts/themes/architecture/templates/cart#support-cart-notes-and-attributes) to apply to checkout and change them in checkout to put back to the cart attribute, which means buyers can set discount codes in cart and checkout both. 
 This demo also renders the metafields of shop and line items used by [this demo](../wiki#provide-the-same-upsell-and-review-as-post-purchase-with-ip-address-blocking) and **outputs many console log lines until their values get retrieved, and also shows the same code as [the source](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) in a Web Worker instance**, which gives you a hint of understanding how Checkout UI Extensions work inside.
 
 [Demo](https://github.com/user-attachments/assets/7f6c85a9-e317-42db-9ea2-ab567eb587d7)
@@ -16,10 +16,10 @@ The following diagram is the overview showing the relationship among extension s
 
 <div align="center">
 <img width="1501" alt="Checkout-UI-Extension-architecture" src="https://github.com/user-attachments/assets/d6bb42a7-568f-4993-b66a-b4610e9ebefb">
-Checkout UI Extension's source codes + extension instances + Web Worker instances image
+
 </div>
 
-**NOTE THAT the Web Worker mapping above is just a image, the actual file mapping and assembling differs based on the timing and how extensions are set in the checkout editor, etc.**
+***NOTE THAT the Web Worker mapping above is just an image, the actual file mapping and assembling differs based on the timing and how extensions are set in the checkout editor, etc.**
 
 ### 2-1. Source code file and extension target relations
 The following diagram shows the relationship among extension, source code and extension targets. **In an extension, a target can have a single source code (to be more accurate, single `function` to register) only but the source codes (functions) are assembled to a single Web Worker for the extension.**
