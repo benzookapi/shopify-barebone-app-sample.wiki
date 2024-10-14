@@ -38,13 +38,13 @@ flowchart LR
 
   subgraph EX1["Extension 2"]
     srcD1(src/Fizz.jsx<br/>Func A)
-    srcS1(src/Buzz.jsx)
+    srcS1(src/Buzz.jsx<br/>Func A)
   end
 
   subgraph EX2["Extension 1"]
-    srcD2(src/Print.jsx)
-    srcS2(src/Hello.jsx)
-    srcS3(src/World.jsx)
+    srcD2(src/Print.jsx<br/>Func A)
+    srcS2(src/Hello.jsx<br/>Func B)
+    srcS3(src/World.jsx<br/>Func C)
   end
   
   subgraph TG1["Checkout Targets"]
