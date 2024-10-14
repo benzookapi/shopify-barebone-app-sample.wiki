@@ -102,8 +102,8 @@ class tS2 static
 class tD dynamic
 
 ```
-- You can check separated functions in separated source files (in the `Hello.jsx` / `World.jsx` case above) in this extension codes with this configuration file. 
-- You can check separated functions in the same file (in the `Buzz.jsx` case above) in this extension codes with this configuration file. 
+- You can check separated functions in separated source files (in the `Hello.jsx` / `World.jsx` case above) in [these extension codes](../tree/main/extensions/my-checkout-ui-ext/src) with [this configuration file](../tree/main/extensions/my-checkout-ui-ext/shopify.extension.toml). 
+- You can check separated functions in a single file (in the `Buzz.jsx` case above) in [this extension code](../tree/main/extensions/my-checkout-ui-ext2/src) with [this configuration file](../tree/main/extensions/my-checkout-ui-ext2/shopify.extension.toml). 
 
 #### How to create a common (shared) code among functions
 aa
