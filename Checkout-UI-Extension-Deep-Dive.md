@@ -19,6 +19,8 @@ The following diagram is the overview showing the relationship among extension s
 Checkout UI Extension's source codes + extension instances + Web Worker instances image
 </div>
 
+**NOTE THAT the Web Worker mapping above is just a image, the actual file mapping and assembling differs based on the timing and how extensions are set in the checkout editor, etc.**
+
 ### 2-1. Source code file and extension target relations
 The following diagram shows the relationship among extension, source code and extension targets. **In an extension, a target can have a single source code (to be more accurate, single `function` to register) only but the source codes (functions) are assembled to a single Web Worker for the extension.**
 
