@@ -37,13 +37,13 @@ config:
 flowchart LR
 
   subgraph EX1["Extension 2"]
-    srcD1(src/Fizz.jsx<br/>Func A)
-    srcS1(src/Buzz.jsx<br/>Func B<br/>Func C)
+    srcD1(src/Fizz.jsx<br/>Func-A)
+    srcS1(src/Buzz.jsx<br/>Func-B<br/>Func-C)
   end
 
   subgraph EX2["Extension 1"]
-    srcD2(src/Hello.jsx<br/>Func A)
-    srcS2(src/World.jsx<br/>Func B)
+    srcD2(src/Hello.jsx<br/>Func-A)
+    srcS2(src/World.jsx<br/>Func-B)
   end
   
   subgraph TG1["Checkout Targets"]
