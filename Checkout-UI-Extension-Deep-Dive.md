@@ -21,7 +21,7 @@ The following diagram is the overview showing the relationship among extension s
 
 _*NOTE THAT the Web Worker mapping above is just an image, the actual file mapping and assembling structure differs based on the timing and how extensions are set in the checkout editor, etc._
 
-### 2-1. Source code file and extension target relations
+### 2-1. Source code with functions, extension targets, and Web Workers
 The following diagram shows the relationship among extension, source code and extension targets. In an extension, a target can have a single source code (to be more accurate, single `function` to register) only and the source codes (functions) are assembled to a single Web Worker for the extension.
 
 ```mermaid
