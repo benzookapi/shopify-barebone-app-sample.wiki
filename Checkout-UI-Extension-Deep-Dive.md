@@ -180,11 +180,19 @@ Most of Shopify Checkout UI Extension APIs are supposed to be called asynchronou
 If you want to use `await`, you have to wrap the code with your `async` functions as follows, but note that the function call itself is `async` in the loading.
 
 ```JavaScript
-function Extension() {
+function Extension() { // This function cannot be `async`.
+  let res = {};
+  const my_func = async () => {
+    res = await useApplyDiscountCodeChange(); // You can add `await` inside the `async` function only.
+  };
 
+  my_func(); // You cannot add `await` here, so this func is called `async`.
 
+  // res = await useApplyDiscountCodeChange(); // This code produces errors.
 
-  return (<></>); // return React DOM
+  console.log(`${res}`); // In this timing, `res` is possible to be empty.
+
+  return (<Text>{res}</Text>);  // You cannot expect `res` has a value.
 
 }
 
