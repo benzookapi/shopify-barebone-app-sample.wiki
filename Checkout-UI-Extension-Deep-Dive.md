@@ -146,7 +146,6 @@ function Extension() {
 
 ```
 
-
 ### 2-4. The relation among source codes, extension targets, and Web Workers
 The following diagram shows the relationship among extension, source code and extension targets. In an extension, a target can have a single source code (to be more accurate, single `function` to register) only and the source codes (functions) are assembled to a single Web Worker for the extension.
 
@@ -236,3 +235,9 @@ Note that if you set duplicated source codes (functions) to a single target in a
 If you want to create a common (shared) code among the extension functions, the following approaches work.
 - In _a single source file_ (in the `Buzz.jsx` case above), simply create a function in it to be called by each registered function like `commonFuncInFile` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
 - Among _multiple source files_ (in the `Hello.jsx` + `World.jsx` case above), create a separated file to be imported by each source file to be called by each registered function like`commonFuncExternal` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
+
+### 2-5. The Difference between React (*.jsx with hooks) and Vanilla JS (*.js with pure JavaScript only)
+
+## 3. TIPS as FAQ
+### 3-1. Can I receive events when buyers change fields in checkout UI?
+- YES
