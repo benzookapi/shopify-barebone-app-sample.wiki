@@ -129,7 +129,7 @@ sequenceDiagram
     participant Extension
     participant Shopify
 
-Buyer-)Shopify: Enter the checkout flow with some values
+Buyer-)Shopify: Enter the checkout flow with some values or input the value in checkout
 loop infinite
   Shopify-->>Extension: Load the extension code (Extension1.Func-A, etc)
   Extension->>Shopify: Call reference APIs to get the current value (useDiscountCodes, etc.)
@@ -147,7 +147,7 @@ sequenceDiagram
     participant Extension
     participant Shopify
 
-Buyer-)Shopify: Enter the checkout flow with some values
+Buyer-)Shopify: Enter the checkout flow with some values or input the value in checkout
 loop While the value is changed
   critical Load the extension code only when the value gets changed
     Shopify-->>Extension: Load the extension code (Extension1.Func-A, etc)
