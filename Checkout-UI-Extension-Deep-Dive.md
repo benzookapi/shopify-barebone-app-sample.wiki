@@ -176,7 +176,7 @@ export default reactExtension("purchase.checkout.block.render", () => (
   <Extension />
 ));
 
-function Extension() { // This function cannot be `async`.
+function Extension() { // This line cannot be `async function Extension()`.
 
   let res = {};
   let res2 = {};
