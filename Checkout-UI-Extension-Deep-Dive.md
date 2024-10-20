@@ -140,6 +140,7 @@ end
 ```
 
 </div>
+<div style="text-align:center;">How the infinite loop happens</div>
 
 ### 2-3. All code must be asynchronous by default
 
