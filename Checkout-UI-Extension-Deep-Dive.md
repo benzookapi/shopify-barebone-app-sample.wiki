@@ -10,7 +10,7 @@ This document describes about how [Checkout UI Extensions](https://shopify.dev/d
 ### 2-1. The extension loading happens multiple times and reactively
 The following demo reads metafields and accepts discount codes in [cart attributes](https://shopify.dev/docs/storefronts/themes/architecture/templates/cart#support-cart-notes-and-attributes) and checkout input field both to share the value with each other. You may notice that a console.log for `Extension() / useSettings` at [the beginning of the extension code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) that is called when the extension is loaded by Shopify,  **gets output multiple times** and **output again if the buyer changes the discount code** in checkout UI. 
 
-Especially, **metafields need attention because their hooks don't return values in the first loadings** (you can check it with `Extension() / appMetafield` console outputs which shows [useAppMetafields](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/metafields#useAppMetafields) hooks return empty values in the first some calls).
+Especially, **metafields need attention because their hooks don't return values in the first loadings** (you can check it with `Extension() / appMetafield` console outputs from the code which shows [useAppMetafields](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/metafields#useAppMetafields) hooks return empty values in the first some calls).
 
 [Demo](https://github.com/user-attachments/assets/ca72e8c9-2781-401b-b214-2421fb43fd14)
 
@@ -26,9 +26,11 @@ If you want to avoid unnecessary or unexpected code executions while this multip
 
 #### ✅Dos
 - Make your extension code [idempotent](https://en.wikipedia.org/wiki/Idempotence) like handling payment transactions
+- Empty data handling for lazy loaded (delayed) data like metafields from React hooks.
 
 #### ❌Don'ts
 - Rely on how many times your code is called or expect it runs in [singleton](https://en.wikipedia.org/wiki/Singleton_pattern)
+- Expect all data is given in the initial loading
 
 ### 2-2. Reading and writing the same items in a loading execution makes infinite loops
 The demo above uses [useDiscountCodes](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#useDiscountCodes) and [useApplyDiscountCodeChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#useApplyDiscountCodeChange) both in the initial loading which causes **infinite loop** inside because once the referred items changed, its reference API gets called as reloading of the extension code regardless of the value changed actually or not. To prevent this, [the demo code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) uses [the browser local storage API](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/storage#useStorage) to check if the value is actually changed or not, storing the results of extension APIs.
