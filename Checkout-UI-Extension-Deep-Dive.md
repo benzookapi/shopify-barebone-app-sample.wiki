@@ -20,18 +20,13 @@ Also, the next demo shows the number of the console outputs differs based on the
 
 <p align="center">Demo 2: How the number of loading executions get increased or reduced<p>
 
-If you are not aware of this behavior and expect the extension loading is always single, you will fall into some pitfalls.
-
-If you want to avoid unnecessary or unexpected code executions while this multiple loading, [useEffect hook in React](https://react.dev/reference/react/useEffect) is one of approach that execute the code only when the values are changed as [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) does (the multiple loading itself cannot be prevented, tho).
+If you want to avoid unnecessary or unexpected code executions while this multiple loading, [useEffect hook in React](https://react.dev/reference/react/useEffect) is one of approach that executes the code only when the values are changed like [this](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) (the multiple loading itself cannot be prevented, tho).
 
 #### ✅Dos
 - Make your extension code [idempotent](https://en.wikipedia.org/wiki/Idempotence) like handling payment transactions
 
 #### ❌Don'ts
 - Rely on how many times your code is called or expect it runs in [singleton](https://en.wikipedia.org/wiki/Singleton_pattern)
-
-
-
 
 ### 2-2. The relation among source codes, extension targets, and Web Workers
 The following diagram shows the relationship among extension, source code and extension targets. In an extension, a target can have a single source code (to be more accurate, single `function` to register) only and the source codes (functions) are assembled to a single Web Worker for the extension.
@@ -118,7 +113,7 @@ class tD dynamic
 - You can check _separated functions in a single file_ (in the `Buzz.jsx` case above) in [this extension code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) with [this configuration file](../tree/main/extensions/my-checkout-ui-ext-2/shopify.extension.toml). 
 - If you set duplicated source codes (functions) to a single target in a configuration file, `shopify app deploy` command produces an  error with a message like `Duplicate targets found: purchase.checkout.block.render Extension point targets must be unique`.
 
-#### TIPS: How to create a common (shared) code among functions
+If you want to create a common (shared) code among the extension functions, the following approaches work.
 - In _a single source file_ (in the `Buzz.jsx` case above), simply create a function in it to be called by each registered function (you can check `commonFuncInFile` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx)).
 - Among _multiple source files_ (in the `Hello.jsx` + `World.jsx` case above), create a separated file to be imported by each source file to be called by each registered function (you can check `commonFuncExternal` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx))
 
