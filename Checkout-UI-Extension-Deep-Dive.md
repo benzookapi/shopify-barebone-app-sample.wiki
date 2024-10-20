@@ -243,7 +243,7 @@ If you want to create a common (shared) code among the extension functions, the 
 ### 2-5. The difference between React (with hooks) and Vanilla JS (pure JavaScript only)
 [Shopify.dev](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/components/actions/button) supports _React_ and _Vanilla JS_ for writing Checkout UI Extensions (_React_ is recommended with more samples and easier UI reactivation, tho).
 
-This sample has two source codes of [Checkout.jsx for React](../tree/main/extensions/my-checkout-ui-ext-2/Checkout.jsx) and [Checkout.js for Vanilla JS](../tree/main/extensions/my-checkout-ui-ext-2/Checkout.js) which you can switch in [configuration file](../tree/main/extensions/my-checkout-ui-ext-2/shopify.extension.toml) to check how the behaviors differ. 
+This sample has two source codes of [Checkout.jsx for React](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) and [Checkout.js for Vanilla JS](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.js) which you can switch in [configuration file](../tree/main/extensions/my-checkout-ui-ext-2/shopify.extension.toml) to check how the behaviors differ. 
 
 The following table shows the major differences between React and Vanilla JS integration.
 
