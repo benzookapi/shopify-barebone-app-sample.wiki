@@ -168,10 +168,10 @@ end
 
 <p align="center">Diagram 2: How to prevent the infinite loop<p>
 
-####✅Dos
+#### ✅Dos
 - Make your extension code [idempotent](https://en.wikipedia.org/wiki/Idempotence) like handling payment transactions
 
-####❌Don'ts
+#### ❌Don'ts
 - Do not rely on how many times your code is called or make your extension design [singleton](https://en.wikipedia.org/wiki/Singleton) 
 
 ### 2-3. All code must be asynchronous by default
