@@ -110,7 +110,7 @@ class tD dynamic
 - In _a single source file_ (in the `Buzz.jsx` case above), simply create a function in it to be called by each registered function (you can check `commonFuncInFile` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx)).
 - Among _multiple source files_ (in the `Hello.jsx` + `World.jsx` case above), create a separated file to be imported by each source file to be called by each registered function (you can check `commonFuncExternal` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx))
 
-### 2-2. All code must be ready for multiple loading reactively
+### 2-2. Making the extension code ready for multiple loading reactively
 Extension codes which run when the buyer enters checkout flow (`Func-A`, `Func-B`, `Func-C` above) are supposed to be **executed (called)  multiple times** in the following cases.
 1. Retrieving data with some delay (lazy loading) such as _Metafields_ (The first loading returns the empty in metafields and the extension function gets called multiple times until it retrieves the value). You can check `Extension() / appMetafield` console outputs in the demo above with [this source](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
 2. The used (referred or applied) fields by extension codes like _cart attributes, discount code, shipping address, etc. have been updated_. You can check `Extension() / attrValue /` and `Extension() / discountCode /` console outputs in the demo above with [this source](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
@@ -121,7 +121,7 @@ The demo above with [this code](../tree/main/extensions/my-checkout-ui-ext-2/src
 
 If you want to avoid unnecessary or unexpected code executions while this multiple loading, [useEffect hook in React](https://react.dev/reference/react/useEffect) is one of approach that execute the code only when the values are changed as [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) does (the multiple loading itself cannot be prevented, tho).
 
-Also, it uses [useDiscountCodes](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#useDiscountCodes) and [useApplyDiscountCodeChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#useApplyDiscountCodeChange) both in the initial loading which causes **infinite loop** inside because in the `case 2` above, once the referred items changed, its reference API gets called as reloading of the extension code regardless of the value changed actually or not, so this sample uses [useStorage](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/storage#useStorage) to check if the value was changed or not with caching the result to prevent the loop in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
+Also, this demo uses [useDiscountCodes](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#useDiscountCodes) and [useApplyDiscountCodeChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#useApplyDiscountCodeChange) both in the initial loading which causes **infinite loop** inside because in the `case 2` above, once the referred items changed, its reference API gets called as reloading of the extension code regardless of the value changed actually or not, so this sample uses [useStorage](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/storage#useStorage) to check if the value was changed or not with caching the result to prevent the loop in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
 
 _*The best practice of preventing the infinite loop above is NOT using reference and updating APIs for the same item in the initial loading (e.g. splitting to some button click events, etc.), but some use cases like this demo require reference and updating between different items (`attributes` and `discounts`,etc.) each other which cannot apply this practice._
 
@@ -141,7 +141,7 @@ loop infinite
 end
 ```
 
-<p align="center">How the infinite loop happens<p>
+<p align="center">Diagram 1: How the infinite loop happens<p>
 
 ```mermaid
 sequenceDiagram
@@ -166,8 +166,13 @@ loop While the value is changed
 end
 ```
 
-<p align="center">How to prevent the infinite loop<p>
+<p align="center">Diagram 2: How to prevent the infinite loop<p>
 
+####✅Dos
+- Make your code [idempotent](https://en.wikipedia.org/wiki/Idempotence) like handling payment transactions
+
+####❌Don'ts
+- Do not rely on how many times your code is called or make the system design [singleton](https://en.wikipedia.org/wiki/Singleton) 
 
 ### 2-3. All code must be asynchronous by default
 
