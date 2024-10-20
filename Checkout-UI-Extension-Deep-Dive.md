@@ -110,7 +110,7 @@ class tD dynamic
 - In _a single source file_ (in the `Buzz.jsx` case above), simply create a function in it to be called by each registered function (you can check `commonFuncInFile` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx)).
 - Among _multiple source files_ (in the `Hello.jsx` + `World.jsx` case above), create a separated file to be imported by each source file to be called by each registered function (you can check `commonFuncExternal` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx))
 
-### 2-2. Making the extension code ready for multiple loading reactively
+### 2-2. Making the code ready for multiple loading reactively
 Extension codes which run when the buyer enters checkout flow (`Func-A`, `Func-B`, `Func-C` above) are supposed to be **executed (called)  multiple times** in the following cases.
 1. Retrieving data with some delay (lazy loading) such as _Metafields_ (The first loading returns the empty in metafields and the extension function gets called multiple times until it retrieves the value). You can check `Extension() / appMetafield` console outputs in the demo above with [this source](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
 2. The used (referred or applied) fields by extension codes like _cart attributes, discount code, shipping address, etc. have been updated_. You can check `Extension() / attrValue /` and `Extension() / discountCode /` console outputs in the demo above with [this source](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
@@ -172,8 +172,9 @@ end
 - Make your extension code [idempotent](https://en.wikipedia.org/wiki/Idempotence) like handling payment transactions
 
 #### ❌Don'ts
-- Do not rely on how many times your code is called or make your extension design [singleton](https://en.wikipedia.org/wiki/Singleton) 
+- Rely on how many times your code is called or make your extension design [singleton](https://en.wikipedia.org/wiki/Singleton) 
 
-### 2-3. All code must be asynchronous by default
+### 2-3. Writing the code asynchronous by default
+Most of Shopify Checkout UI Extension APIs are supposed to be called asynchronous (async) especially updating APIs like [useApplyDiscountCodeChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#useApplyDiscountCodeChange), and the extension code to be registered (`function Extension()` in this [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx)) is NOT async (if you change the code to `async function Extension()`, the extension produces the error in checkout), so the loading code can NOT use `await` for those async APIs above. 
 
 
