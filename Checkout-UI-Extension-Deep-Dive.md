@@ -195,7 +195,7 @@ function Extension() { // This function cannot be `async`.
 
   console.log(`${res2}`);
 
-  return (<Text>{res} {res2}</Text>);  // You cannot expect `res` and `res2` have values.
+  ...
 
 }
 
@@ -212,7 +212,7 @@ function Extension() {
 
   const my_func = async () => {
     res = await useApplyDiscountCodeChange();
-    res2 = await useApplyAttributeChange(); // 
+    res2 = await useApplyAttributeChange();
   };
 
   my_func(); 
@@ -231,4 +231,6 @@ function Extension() {
 }
 
 ```
+
+
 
