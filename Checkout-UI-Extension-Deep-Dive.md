@@ -189,15 +189,13 @@ function Extension() { // This line cannot be `async function Extension()`.
 
   // res = await useApplyDiscountCodeChange(); // This code produces errors.
 
-  console.log(`${res}`); // In this timing, `res` is possible to be empty.
-
   const my_func2 = async () => {
     res2 = await useApplyAttributeChange();
   };
 
   my_func2(); // my_func2() doesn't await my_func()
 
-  console.log(`${res2}`);
+  console.log(`${res} ${res2}`); // In this timing, `res` and `res2` are possible to be empty.
 
   ...
 
