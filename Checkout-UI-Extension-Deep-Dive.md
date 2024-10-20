@@ -249,7 +249,7 @@ The following table shows the major differences between React and Vanilla JS int
 
 ||React|Vanila JS|
 |--|--|--|
-|Multiple loading|Yes (if the )||
+|How to access data |React hooks (use***())|Subscribe functions (api.***.subscribe((entry) => {}))|
 
 
 ## 3. TIPS as FAQ
