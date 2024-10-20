@@ -26,7 +26,7 @@ If you want to avoid unnecessary or unexpected code executions while this multip
 
 #### ✅Dos
 - Make your extension code [idempotent](https://en.wikipedia.org/wiki/Idempotence) like handling payment transactions
-- Empty data handling for lazy loaded (delayed) data like metafields from React hooks.
+- Empty data handling for lazy loaded (delayed) data like metafields from React hooks
 
 #### ❌Don'ts
 - Rely on how many times your code is called or expect it runs in [singleton](https://en.wikipedia.org/wiki/Singleton_pattern)
