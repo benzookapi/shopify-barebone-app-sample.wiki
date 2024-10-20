@@ -19,7 +19,7 @@ Also, the next demo shows the number of the console outputs differs based on the
 
 <p align="center">Demo 2: How the number of loading executions get increased or reduced<p>
 
-If you are not aware of this behavior and expect the extension loading is always single, you will fall in some pitfalls.
+If you are not aware of this behavior and expect the extension loading is always single, you will fall into some pitfalls.
 
 ### 2-1. Understanding the relation among source codes, extension targets, and Web Workers
 The following diagram shows the relationship among extension, source code and extension targets. In an extension, a target can have a single source code (to be more accurate, single `function` to register) only and the source codes (functions) are assembled to a single Web Worker for the extension.
