@@ -121,7 +121,7 @@ If you want to create a common (shared) code among the extension functions, the 
 ### 2-3. Reading and writing the same items in a loading execution makes infinite loops
 The demo above uses [useDiscountCodes](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#useDiscountCodes) and [useApplyDiscountCodeChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#useApplyDiscountCodeChange) both in the initial loading which causes **infinite loop** inside because once the referred items changed, its reference API gets called as reloading of the extension code regardless of the value changed actually or not. To prevent this, [the demo code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) uses [the browser local storage API](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/storage#useStorage) to check if the value is actually changed or not, storing the results of extension APIs.
 
-_*The best practice of preventing the infinite loop above is NOT using reference and updating APIs for the same item in the initial loading (e.g. splitting to some button click events, etc.), but some use cases like this demo require reference and updating between different items (`attributes` and `discounts`,etc.) each other which cannot apply this practice._
+_*The best practice of preventing this infinite loop is NOT using reading and writing APIs for the same items altogether (e.g. splitting them to other events like button clicks, etc.), but if you have to integrate it for your (merchant's) needs, the storage cache approach above could be an option._
 
 ```mermaid
 sequenceDiagram
