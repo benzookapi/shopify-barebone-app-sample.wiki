@@ -128,9 +128,13 @@ sequenceDiagram
     participant Shopify
 
 Buyer-)Shopify: Enter the checkout flow
-Shopify-->>Extension: Load the extension code (Extension1.Func-A, etc)
-Extension->>Shopify: Call reference APIs (useAttributeValues, etc.)
-
+loop Unless reference API calls are stopped
+  Shopify-->>Extension: Load the extension code (Extension1.Func-A, etc)
+  Extension->>Shopify: Call reference APIs (useAttributeValues, etc.)
+  Shopify-->>Extension: Return the current value
+  Extension->>Shopify: Call update APIs (applyAttributeChange, etc.)
+  Shopify-->>Extension: Return the API result
+end
 
 
 ```
