@@ -251,7 +251,7 @@ The following table shows the major differences between React and Vanilla JS int
 |--|--|--|
 |How to access data |**React** hooks (useXXX())|**Subscribe** functions (api.XXX.subscribe((entry) => {})) Some data like [settings](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/settings#standardapi-propertydetail-settings) can be accessed through api.XXX.**current**|
 |Multiple loading|**Yes** (when the data access hooks are used, especially **metafields** trigger many loadings)|**No** (the subscribe function's callback = (entry) => {} get called multiple times)|
-|Reactivate UI automatically|**Yes** (React UI components render the data automatically when the variables get changed)|**No** (React UI components rendering needs to be called manually when the variables get changed)|
+|Reactivate UI automatically|**Yes** (React UI components render the data automatically when the variables get changed)|**No** (React UI components rendering needs to be called again when the variables get changed)|
 
 
 ## 3. TIPS as FAQ
