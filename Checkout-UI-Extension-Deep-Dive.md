@@ -121,6 +121,8 @@ The demo above with [this code](../tree/main/extensions/my-checkout-ui-ext-2/src
 
 Also, it uses [useDiscountCodes](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#useDiscountCodes) and [useApplyDiscountCodeChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#useApplyDiscountCodeChange) both in the initial loading which causes **infinite loop** inside because in the `case 2` above, once the referred items changed, its reference API gets called as reloading of the extension code regardless of the value changed actually or not, so this sample uses [useStorage](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/storage#useStorage) to check if the value was changed or not with caching the result to prevent the loop in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
 
+_*The best practice of preventing the infinite loop above is NOT using reference and updating APIs for the same item in the initial loading (e.g. splitting to some button click events, etc.), but some use cases like this demo require reference and updating between different items ('attributes' and 'discounts',etc.) across pages and those cases cannot apply this practice._
+
 ```mermaid
 sequenceDiagram
     actor Buyer
