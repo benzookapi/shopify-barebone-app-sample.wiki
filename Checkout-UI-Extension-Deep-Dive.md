@@ -249,7 +249,7 @@ The following table shows the major differences between React and Vanilla JS int
 
 ||React|Vanila JS|
 |--|--|--|
-|How to access data |**React** hooks (use***())|**Subscribe** functions (api.***.subscribe((entry) => {})) *Some data like [settings](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/settings#standardapi-propertydetail-settings) can be accessed through api.***.**current**|
+|How to access data |**React** hooks (use***())|**Subscribe** functions (api.***.subscribe((entry) => {})) Some data like [settings](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/settings#standardapi-propertydetail-settings) can be accessed through api.***.current|
 |Multiple loading|**Yes** (when the data access hooks are used, especially metafields ones trigger many loadings)|**No** (the subscribe function's callback = (entry) => {} get called multiple times)|
 
 
