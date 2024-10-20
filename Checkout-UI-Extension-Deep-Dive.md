@@ -7,19 +7,14 @@ This document describes about how [Checkout UI Extensions](https://shopify.dev/d
 - [This sample app's code](../tree/main/extensions/my-checkout-ui-ext-2)
 
 ## 2. How Checkout UI Extensions work inside
-Let's have a look at the following demo that accepts discount codes in [cart attributes](https://shopify.dev/docs/storefronts/themes/architecture/templates/cart#support-cart-notes-and-attributes) to apply to checkout and change them in checkout to put back to the cart attribute, which means buyers can set discount codes in cart and checkout both. 
-This demo also renders the metafields of shop and line items used by [this demo](../wiki#provide-the-same-upsell-and-review-as-post-purchase-with-ip-address-blocking) and **outputs many console log lines until the values get retrieved, and also shows the same code as [the source](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) in a Web Worker instance**, which gives you a hint of understanding how Checkout UI Extensions work inside.
+The following demo reads metafields and accepts discount codes in [cart attributes](https://shopify.dev/docs/storefronts/themes/architecture/templates/cart#support-cart-notes-and-attributes) and checkout input field both to share the value with each other. You may notice that a console.log for `Extension() / useSettings` at [the beginning of the extension code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) that is called when the extension is loaded by Shopify,  **gets output multiple times** and **output again if the buyer changed the discount code** in checkout UI. 
 
-[Demo](https://github.com/user-attachments/assets/7f6c85a9-e317-42db-9ea2-ab567eb587d7)
+[Demo](https://github.com/user-attachments/assets/ca72e8c9-2781-401b-b214-2421fb43fd14)
 
-The following diagram is the overview showing the relationship among extension source code, its instance, and Web Worker instances based on the behavior above.
+Also, the next demo shows the number of the console outputs differs based on the extension settings that enables / disables reading the metafields, cart attributes, and discount codes with [Checkout UI Extension APIs](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis). If you read more data from the React hooks (`use***()`), the number of log outputs get increased, which means the extension loading with [the registered function = Extension()](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) **gets  called multiply**.
 
-<div align="center">
-<img width="1501" alt="Checkout-UI-Extension-architecture" src="https://github.com/user-attachments/assets/d6bb42a7-568f-4993-b66a-b4610e9ebefb">
+[Demo](https://github.com/user-attachments/assets/ff9906b0-c76b-4a54-8d7a-a0e68dc6c45f) 
 
-</div>
-
-_*NOTE THAT the Web Worker mapping above is just an image, the actual file mapping and assembling structure differs based on the timing and how extensions are set in the checkout editor, etc._
 
 ### 2-1. Understanding the relation among source codes, extension targets, and Web Workers
 The following diagram shows the relationship among extension, source code and extension targets. In an extension, a target can have a single source code (to be more accurate, single `function` to register) only and the source codes (functions) are assembled to a single Web Worker for the extension.
