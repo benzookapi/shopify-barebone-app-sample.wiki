@@ -121,6 +121,7 @@ The demo above with [this code](../tree/main/extensions/my-checkout-ui-ext-2/src
 
 Also, it uses [useAttributeValues](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/attributes#useAttributeValues) and [applyAttributeChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/attributes#useApplyAttributeChange) (and for `Discount`) both in the initial loading too which causes **infinite loop** inside because in the `case 2` above, once the referred items changed, its reference API gets called as reloading of the extension code regardless of the value changed actually or not, so this sample uses [useStorage](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/storage#useStorage) to check if the value was changed or not with caching the result to prevent the loop.
 
+<div style="text-align:center;">
 ```mermaid
 sequenceDiagram
     actor Buyer
@@ -135,10 +136,8 @@ loop Unless reference API calls are stopped
   Extension->>Shopify: Call update APIs (applyAttributeChange, etc.)
   Shopify-->>Extension: Return the API result
 end
-
-
 ```
-
+</div>
 
 ### 2-3. All code must be asynchronous by default
 
