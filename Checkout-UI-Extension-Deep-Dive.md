@@ -20,7 +20,7 @@ Also, the next demo shows the number of the console outputs differs based on the
 
 <p align="center">Demo 2: How the number of loading executions get increased or reduced<p>
 
-Especially, metafields need attention because their hooks don't return the value in the first some loading (you can check it with `Extension() / appMetafield` console outputs)
+Especially, **metafields need attention because their hooks don't return values in the first loadings** (you can check it with `Extension() / appMetafield` console outputs which shows [useAppMetafields](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/metafields#useAppMetafields) hooks return empty values in the first some calls).
 
 If you want to avoid unnecessary or unexpected code executions while this multiple loading, [useEffect hook in React](https://react.dev/reference/react/useEffect) is one of approach that executes the code only when the values are changed like [this](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) (the multiple loading itself cannot be prevented, tho).
 
