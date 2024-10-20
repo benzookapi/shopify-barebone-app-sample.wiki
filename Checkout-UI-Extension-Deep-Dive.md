@@ -119,7 +119,21 @@ Otherwise, the extension code is called one time only unless the buyer refresh t
 
 The demo above with [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) refers app metafields and the extension code (the registered function named `Extension`) gets called more than 20 times in the initial page loading in the `case 1` above.
 
-Also, it uses [useAttributeValues](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/attributes#useAttributeValues) and [applyAttributeChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/attributes#useApplyAttributeChange) both in the initial loading too which causes **infinite loop** inside because in the `case 2` above, once the referred items changed, its reference API gets called as the reloading of the extension code regardless of the value changed actually or not, so this sample uses [useStorage](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/storage#useStorage) to check if the value was changed or not to prevent the loop.
+Also, it uses [useAttributeValues](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/attributes#useAttributeValues) and [applyAttributeChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/attributes#useApplyAttributeChange) (and for `Discount`) both in the initial loading too which causes **infinite loop** inside because in the `case 2` above, once the referred items changed, its reference API gets called as reloading of the extension code regardless of the value changed actually or not, so this sample uses [useStorage](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/storage#useStorage) to check if the value was changed or not with caching the result to prevent the loop.
+
+```mermaid
+sequenceDiagram
+    actor Buyer
+    participant Extension
+    participant Shopify
+
+Buyer->>Shopify: Enter the checkout flow
+Shopify-->> Extension: Load the extension code (Extension1.Func-A, etc)
+Extension-) Shopify: Call reference APIs (useAttributeValues, etc.)
+
+
+
+```
 
 
 ### 2-3. All code must be asynchronous by default
