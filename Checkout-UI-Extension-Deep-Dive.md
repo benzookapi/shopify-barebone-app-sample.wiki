@@ -175,6 +175,19 @@ end
 - Rely on how many times your code is called or expect it runs in [singleton](https://en.wikipedia.org/wiki/Singleton_pattern)
 
 ### 2-3. Writing the code asynchronous by default
-Most of Shopify Checkout UI Extension APIs are supposed to be called asynchronous (async) especially updating APIs like [useApplyDiscountCodeChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#useApplyDiscountCodeChange), and the extension code to be registered (`function Extension()` in this [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx)) is NOT async (if you change the code to `async function Extension()`, the extension produces the error in checkout), so the loading code can NOT use `await` for those async APIs above. 
+Most of Shopify Checkout UI Extension APIs are supposed to be called asynchronous (`async`) especially updating APIs like [useApplyDiscountCodeChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#useApplyDiscountCodeChange), and the extension code to be registered (`function Extension()` in this [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx)) is **NOT** `async` (if you change the code to `async function Extension()`, the extension produces the error in checkout), so the loading code can **NOT** use `await` for those async APIs above. 
+
+If you want to use `await`, you have to wrap the code with your `async` functions as follows, but note that the function call itself is `async` in the loading.
+
+```JavaScript
+function Extension() {
+
+
+
+  return (<></>); // return React DOM
+
+}
+
+```
 
 
