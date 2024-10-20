@@ -172,6 +172,10 @@ Most of the extension APIs are supposed to be called asynchronous (`async`) espe
 If you want to use `await`, you have to wrap the code with your `async` functions as follows, but note that the function call itself is `async` in the loading.
 
 ```JavaScript
+export default reactExtension("purchase.checkout.block.render", () => (
+  <Extension />
+));
+
 function Extension() { // This function cannot be `async`.
 
   let res = {};
