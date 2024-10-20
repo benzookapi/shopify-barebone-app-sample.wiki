@@ -28,97 +28,7 @@ If you want to avoid unnecessary or unexpected code executions while this multip
 #### ❌Don'ts
 - Rely on how many times your code is called or expect it runs in [singleton](https://en.wikipedia.org/wiki/Singleton_pattern)
 
-### 2-2. The relation among source codes, extension targets, and Web Workers
-The following diagram shows the relationship among extension, source code and extension targets. In an extension, a target can have a single source code (to be more accurate, single `function` to register) only and the source codes (functions) are assembled to a single Web Worker for the extension.
-
-```mermaid
----
-config:
-  layout: elk
-  elk:
-    mergeEdges: false
-    nodePlacementStrategy: LINEAR_SEGMENTS
-  look: default
-  theme: default
----
-flowchart LR
-
-  subgraph EX1["Extension 2"]
-    srcD1(src/Fizz.jsx<br/>Func-A)
-    srcS1(src/Buzz.jsx<br/>Func-B<br/>Func-C)
-  end
-
-  subgraph EX2["Extension 1"]
-    srcD2(src/Hello.jsx<br/>Func-A)
-    srcS2(src/World.jsx<br/>Func-B)
-  end
-  
-  subgraph TG1["Checkout Targets"]
-    tS1(Static: purchase.checkout.actions.render-before)
-    tD(Dynamic: purchase.checkout.block.render)    
-    tS2(Static: purchase.checkout.contact.render-after)
-  end
-
-  subgraph WW1["Web Worker of Extension 2"]
-    srcW1(456/yyy.js<br/>Fizz.Func-A<br/>Buzz.Func-B<br/>Buzz.Func-C)
-  end
-
-  subgraph WW2["Web Worker of Extension 1"]
-    srcW2(123/xxx.js<br/>Hello.Func-A<br/>World.Func-B)
-  end
-
-
-
-srcD1 --> tD
-srcS1 --> tS1
-srcS1 --> tS2
-srcD1 -.->|❌| tS1
-
-srcD2 --> tD
-srcS2 --> tS1
-srcS2 -.->|❌| tD
-
-tD --> srcW1 
-tS1 --> srcW1
-tS2 --> srcW1
-tD --> srcW2
-tS1 --> srcW2
-
-EX1 ==> WW1
-
-EX2 ==> WW2
-
-classDef extension stroke-width:4px
-classDef source fill:#FFFFFF
-classDef worker fill:#E5FFBF
-classDef static fill:#FFC0CB
-classDef dynamic fill:#BFBFFF
-
-class EX1 extension
-class EX2 extension
-class WW1 extension
-class WW2 extension
-class srcD1 source
-class srcS1 source
-class srcD2 source
-class srcS2 source
-class srcW1 worker
-class srcW2 worker
-class tS1 static
-class tS2 static
-class tD dynamic
-
-```
-- You can implement _separated functions in separated source files_ (in the `Hello.jsx` + `World.jsx` case above) like [these extension codes](../tree/main/extensions/my-checkout-ui-ext/src) with [this configuration file](../tree/main/extensions/my-checkout-ui-ext/shopify.extension.toml). 
-- You can implement _separated functions in a single file_ (in the `Buzz.jsx` case above) like [this extension code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) with [this configuration file](../tree/main/extensions/my-checkout-ui-ext-2/shopify.extension.toml). 
-
-Note that if you set duplicated source codes (functions) to a single target in a configuration file, `shopify app deploy` command produces an error with a message like `Duplicate targets found: purchase.checkout.block.render Extension point targets must be unique`.
-
-If you want to create a common (shared) code among the extension functions, the following approaches work.
-- In _a single source file_ (in the `Buzz.jsx` case above), simply create a function in it to be called by each registered function like `commonFuncInFile` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
-- Among _multiple source files_ (in the `Hello.jsx` + `World.jsx` case above), create a separated file to be imported by each source file to be called by each registered function like`commonFuncExternal` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
-
-### 2-3. Reading and writing the same items in a loading execution makes infinite loops
+### 2-2. Reading and writing the same items in a loading execution makes infinite loops
 The demo above uses [useDiscountCodes](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#useDiscountCodes) and [useApplyDiscountCodeChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#useApplyDiscountCodeChange) both in the initial loading which causes **infinite loop** inside because once the referred items changed, its reference API gets called as reloading of the extension code regardless of the value changed actually or not. To prevent this, [the demo code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) uses [the browser local storage API](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/storage#useStorage) to check if the value is actually changed or not, storing the results of extension APIs.
 
 _*The best practice of preventing this infinite loop is NOT using reading and writing APIs for the same items altogether (e.g. splitting them to other events like button clicks, etc.), but if you have to integrate it for your (merchant's) needs, the storage cache approach above could be an option._
@@ -237,4 +147,92 @@ function Extension() {
 ```
 
 
+### 2-4. The relation among source codes, extension targets, and Web Workers
+The following diagram shows the relationship among extension, source code and extension targets. In an extension, a target can have a single source code (to be more accurate, single `function` to register) only and the source codes (functions) are assembled to a single Web Worker for the extension.
 
+```mermaid
+---
+config:
+  layout: elk
+  elk:
+    mergeEdges: false
+    nodePlacementStrategy: LINEAR_SEGMENTS
+  look: default
+  theme: default
+---
+flowchart LR
+
+  subgraph EX1["Extension 2"]
+    srcD1(src/Fizz.jsx<br/>Func-A)
+    srcS1(src/Buzz.jsx<br/>Func-B<br/>Func-C)
+  end
+
+  subgraph EX2["Extension 1"]
+    srcD2(src/Hello.jsx<br/>Func-A)
+    srcS2(src/World.jsx<br/>Func-B)
+  end
+  
+  subgraph TG1["Checkout Targets"]
+    tS1(Static: purchase.checkout.actions.render-before)
+    tD(Dynamic: purchase.checkout.block.render)    
+    tS2(Static: purchase.checkout.contact.render-after)
+  end
+
+  subgraph WW1["Web Worker of Extension 2"]
+    srcW1(456/yyy.js<br/>Fizz.Func-A<br/>Buzz.Func-B<br/>Buzz.Func-C)
+  end
+
+  subgraph WW2["Web Worker of Extension 1"]
+    srcW2(123/xxx.js<br/>Hello.Func-A<br/>World.Func-B)
+  end
+
+
+
+srcD1 --> tD
+srcS1 --> tS1
+srcS1 --> tS2
+srcD1 -.->|❌| tS1
+
+srcD2 --> tD
+srcS2 --> tS1
+srcS2 -.->|❌| tD
+
+tD --> srcW1 
+tS1 --> srcW1
+tS2 --> srcW1
+tD --> srcW2
+tS1 --> srcW2
+
+EX1 ==> WW1
+
+EX2 ==> WW2
+
+classDef extension stroke-width:4px
+classDef source fill:#FFFFFF
+classDef worker fill:#E5FFBF
+classDef static fill:#FFC0CB
+classDef dynamic fill:#BFBFFF
+
+class EX1 extension
+class EX2 extension
+class WW1 extension
+class WW2 extension
+class srcD1 source
+class srcS1 source
+class srcD2 source
+class srcS2 source
+class srcW1 worker
+class srcW2 worker
+class tS1 static
+class tS2 static
+class tD dynamic
+
+```
+- You can implement _separated functions in separated source files_ (in the `Hello.jsx` + `World.jsx` case above) like [these extension codes](../tree/main/extensions/my-checkout-ui-ext/src) with [this configuration file](../tree/main/extensions/my-checkout-ui-ext/shopify.extension.toml). 
+- You can implement _separated functions in a single file_ (in the `Buzz.jsx` case above) like [this extension code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) with [this configuration file](../tree/main/extensions/my-checkout-ui-ext-2/shopify.extension.toml). 
+
+Note that if you set duplicated source codes (functions) to a single target in a configuration file, `shopify app deploy` command produces an error with a message like `Duplicate targets found: purchase.checkout.block.render Extension point targets must be unique`.
+
+If you want to create a common (shared) code among the extension functions, the following approaches work.
+- In _a single source file_ (in the `Buzz.jsx` case above), simply create a function in it to be called by each registered function like `commonFuncInFile` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
+- Among _multiple source files_ (in the `Hello.jsx` + `World.jsx` case above), create a separated file to be imported by each source file to be called by each registered function like`commonFuncExternal` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
