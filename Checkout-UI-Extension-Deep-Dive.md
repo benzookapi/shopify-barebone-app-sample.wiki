@@ -10,6 +10,8 @@ This document describes about how [Checkout UI Extensions](https://shopify.dev/d
 ### 2-1. The extension loading happens multiple times and reactively
 The following demo reads metafields and accepts discount codes in [cart attributes](https://shopify.dev/docs/storefronts/themes/architecture/templates/cart#support-cart-notes-and-attributes) and checkout input field both to share the value with each other. You may notice that a console.log for `Extension() / useSettings` at [the beginning of the extension code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) that is called when the extension is loaded by Shopify,  **gets output multiple times** and **output again if the buyer changes the discount code** in checkout UI. 
 
+Especially, **metafields need attention because their hooks don't return values in the first loadings** (you can check it with `Extension() / appMetafield` console outputs which shows [useAppMetafields](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/metafields#useAppMetafields) hooks return empty values in the first some calls).
+
 [Demo](https://github.com/user-attachments/assets/ca72e8c9-2781-401b-b214-2421fb43fd14)
 
 <p align="center">Demo 1: How the extension gets loaded multiple times and reactively<p>
@@ -19,8 +21,6 @@ Also, the next demo shows the number of the console outputs differs based on the
 [Demo](https://github.com/user-attachments/assets/ff9906b0-c76b-4a54-8d7a-a0e68dc6c45f) 
 
 <p align="center">Demo 2: How the number of loading executions get increased or reduced<p>
-
-Especially, **metafields need attention because their hooks don't return values in the first loadings** (you can check it with `Extension() / appMetafield` console outputs which shows [useAppMetafields](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/metafields#useAppMetafields) hooks return empty values in the first some calls).
 
 If you want to avoid unnecessary or unexpected code executions while this multiple loading, [useEffect hook in React](https://react.dev/reference/react/useEffect) is one of approach that executes the code only when the values are changed like [this](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) (the multiple loading itself cannot be prevented, tho).
 
