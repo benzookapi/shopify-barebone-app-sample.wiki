@@ -106,19 +106,22 @@ class tD dynamic
 - You can check _separated functions in a single file_ (in the `Buzz.jsx` case above) in [this extension code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) with [this configuration file](../tree/main/extensions/my-checkout-ui-ext-2/shopify.extension.toml). 
 - If you set duplicated source codes (functions) to a single target in a configuration file, `shopify app deploy` command produces an  error with a message like `Duplicate targets found: purchase.checkout.block.render Extension point targets must be unique`.
 
-#### How to create a common (shared) code among functions
+#### TIPS: How to create a common (shared) code among functions
 - In _a single source file_ (in the `Buzz.jsx` case above), simply create a function in it to be called by each registered function (you can check `commonFuncInFile` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx)).
 - Among _multiple source files_ (in the `Hello.jsx` + `World.jsx` case above), create a separated file to be imported by each source file to be called by each registered function (you can check `commonFuncExternal` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx))
 
-### 2-2. All code must be ready for multiple loading in reactive and asynchronous approaches
+### 2-2. All code must be ready for multiple loading reactively
 Extension codes which run when the buyer enters checkout flow (`Func-A`, `Func-B`, `Func-C` above) are supposed to be **executed (called)  multiple times** in the following cases.
 1. Retrieving data with some delay (lazy loading) such as _Metafields_ (The first loading returns the empty in metafields and the extension function gets called multiple times until it retrieves the value). You can check `Extension() / appMetafield` console outputs in the demo above with [this source](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
 2. The used (referred or applied) fields by extension codes like _cart attributes, discount code, shipping address, etc. have been updated_. You can check `Extension() / attrValue /` and `Extension() / discountCode /` console outputs in the demo above with [this source](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
 
 Otherwise, the extension code is called one time only unless the buyer refresh the page or goes to another page (in three page layout). You can check `ExtensionStatic() /` console outputs with [this source](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx). 
 
-The demo above with [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) refers app metafields and applies the cart attribute and the discount code sharing the same value and updated by each other, so the extension code (the registered function named `Extension`) gets called more than 20 times in the initial page loading (most of loading are made by app metafield lazy loading), and those multiple loading are execute asynchronous and even some functions in the code like [applyDiscountCodeChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#checkoutapi-propertydetail-applydiscountcodechange)
+The demo above with [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) refers app metafields and the extension code (the registered function named `Extension`) gets called more than 20 times in the initial page loading in the `case 1` above.
+
+Also, it uses [useAttributeValues](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/attributes#useAttributeValues) and [applyAttributeChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/attributes#useApplyAttributeChange) both in the initial loading too which causes **infinite loop** inside because in the `case 2` above, once the referred items changed, its reference API gets called as the reloading of the extension code regardless of the value changed actually or not, so this sample uses [useStorage](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/storage#useStorage) to check if the value was changed or not to prevent the loop.
 
 
+### 2-3. All code must be asynchronous by default
 
 
