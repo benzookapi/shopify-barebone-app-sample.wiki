@@ -128,7 +128,7 @@ sequenceDiagram
     participant Shopify
 
 Buyer-)Shopify: Enter the checkout flow
-loop Unless reference API calls are stopped
+loop infinite
   Shopify-->>Extension: Load the extension code (Extension1.Func-A, etc)
   Extension->>Shopify: Call reference APIs (useAttributeValues, etc.)
   Shopify-->>Extension: Return the current value
@@ -146,8 +146,8 @@ sequenceDiagram
     participant Shopify
 
 Buyer-)Shopify: Enter the checkout flow
-loop While the values are changed
-  critical Load the code only when the value gets changed
+loop While the value is changed
+  critical Load the extension code only when the value gets changed
     Shopify-->>Extension: Load the extension code (Extension1.Func-A, etc)
     Extension->>Shopify: Call reference APIs (useAttributeValues, etc.)
     Shopify-->>Extension: Return the current value
@@ -157,7 +157,7 @@ loop While the values are changed
     Shopify-->>Extension: Return the API result
   Extension->>Shopify: Update the cash value with Storage API (useStorage.write)
     option if the cash value is the same as the current
-  Extension->>Shopify: Do nothing
+  Extension->>Extension: Do nothing
   end
 end
 ```
