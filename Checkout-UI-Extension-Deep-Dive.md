@@ -217,16 +217,18 @@ function Extension() {
   const my_func = async () => {
     res = await useApplyDiscountCodeChange();
     res2 = await useApplyAttributeChange();
+    console.log(`${res} ${res2}`);
   };
 
   my_func(); 
 
   // Or 
 
-  useApplyDiscountCodeChange().then((res) => {
-     useApplyAttributeChange().then((res2) => {
-       console.log(`${res}`);
-       console.log(`${res2}`);
+  useApplyDiscountCodeChange().then((r1) => {
+     res = r1;
+     useApplyAttributeChange().then((r2) => {
+       res2 = r2;
+       console.log(`${res} ${res2}`);
      });
   });
 
