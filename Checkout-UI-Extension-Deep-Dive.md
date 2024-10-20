@@ -236,7 +236,7 @@ If you want to create a common (shared) code among the extension functions, the 
 - In _a single source file_ (in `Buzz.jsx` case above), simply create a function in it to be called by each registered function like `commonFuncInFile` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
 - Among _multiple source files_ (in `Hello.jsx` + `World.jsx` case above), create a separated file to be imported by each source file to be called by each registered function like`commonFuncExternal` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
 
-### 2-5. The Difference between React (*.jsx with hooks) and Vanilla JS (*.js with pure JavaScript only)
+### 2-5. The Difference between React (with hooks) and Vanilla JS (pure JavaScript only)
 
 ## 3. TIPS as FAQ
 ### 3-1. Can I receive events when buyers change fields in checkout UI?
