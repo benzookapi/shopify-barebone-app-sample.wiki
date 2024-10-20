@@ -236,7 +236,8 @@ If you want to create a common (shared) code among the extension functions, the 
 - Among _multiple source files_ (`Hello.jsx` + `World.jsx` case above), create a separated file to be imported by each source file to be called by each registered function like [`commonFuncExternal`](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) in the demo code.
 - In _a single source file_ (`Buzz.jsx` case above), simply create a function in it to be called by each registered function like [`commonFuncInFile`](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) in the demo code.
 
-### 2-5. The Difference between React (with hooks) and Vanilla JS (pure JavaScript only)
+### 2-5. The difference between React (with hooks) and Vanilla JS (pure JavaScript only)
+[Shopify.dev](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/components/actions/button) supports _React_ and _Vanilla JS_ for writing Checkout UI Extensions 
 
 ## 3. TIPS as FAQ
 ### 3-1. Can I receive events when buyers change fields in checkout UI?
