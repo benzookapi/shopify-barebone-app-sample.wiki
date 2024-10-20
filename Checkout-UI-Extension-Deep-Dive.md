@@ -11,7 +11,7 @@ The following demo reads metafields and accepts discount codes in [cart attribut
 
 [Demo](https://github.com/user-attachments/assets/ca72e8c9-2781-401b-b214-2421fb43fd14)
 
-<p align="center">Demo 1: How the extension gets loaded multiply<p>
+<p align="center">Demo 1: How the extension gets loaded multiply and reactively<p>
 
 Also, the next demo shows the number of the console outputs differs based on the extension settings that enables / disables reading the metafields, cart attributes, and discount codes with [the extension API hooks](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis). If you read more data from the React hooks (`use***()`), the number of log outputs get increased, which means the extension loading with [the registered function = Extension()](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) **gets  called multiply based on how many times data reference APIs are called**.
 
