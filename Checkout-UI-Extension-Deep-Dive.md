@@ -228,7 +228,7 @@ class tD dynamic
 
 ```
 - You can implement _separated functions in separated source files_ (`Func-A` in `Hello.jsx` + `Func-B` in `World.jsx` case above) like [these extension codes](../tree/main/extensions/my-checkout-ui-ext/src) with [this configuration file](../tree/main/extensions/my-checkout-ui-ext/shopify.extension.toml). 
-- You can implement _separated functions in a single file_ (`Func-A` + `Func-B` in `Buzz.jsx` case above) like [this extension code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) with [this configuration file](../tree/main/extensions/my-checkout-ui-ext-2/shopify.extension.toml). 
+- You can implement _separated functions in a single file_ (`Func-B` + `Func-C` in `Buzz.jsx` case above) like [this extension code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) with [this configuration file](../tree/main/extensions/my-checkout-ui-ext-2/shopify.extension.toml). 
 
 Note that if you set duplicated source codes (functions) to a single target in a configuration file, `shopify app deploy` command produces an error with a message like `Duplicate targets found: purchase.checkout.block.render Extension point targets must be unique`.
 
