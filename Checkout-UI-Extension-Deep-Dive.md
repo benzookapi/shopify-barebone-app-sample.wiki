@@ -117,7 +117,7 @@ Extension codes which run when the buyer enters checkout flow (`Func-A`, `Func-B
 
 Otherwise, the extension code is called one time only unless the buyer refresh the page or goes to another page (in three page layout). You can check `ExtensionStatic() /` console outputs with [this source](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx). 
 
-The demo above refers app metafields and the extension code (the registered function named `Extension`) gets called more than 20 times in the initial page loading in the `case 1` above.
+The demo above refers app metafields and the extension code (the registered function named [Extension()](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx)) gets called more than 20 times in the initial page loading in the `case 1` above.
 
 If you want to avoid unnecessary or unexpected code executions while this multiple loading, [useEffect hook in React](https://react.dev/reference/react/useEffect) is one of approach that execute the code only when the values are changed as [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) does (the multiple loading itself cannot be prevented, tho).
 
