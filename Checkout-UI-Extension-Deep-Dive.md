@@ -233,7 +233,7 @@ class tD dynamic
 Note that if you set duplicated source codes (functions) to a single target in a configuration file, `shopify app deploy` command produces an error with a message like `Duplicate targets found: purchase.checkout.block.render Extension point targets must be unique`.
 
 If you want to create a common (shared) code among the extension functions, the following approaches work.
-- In _a single source file_ (`Func-B` + `Func-C` in `Buzz.jsx` case above), simply create a function in it to be called by each registered function like `commonFuncInFile` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
+- In _a single source file_ (`Func-B` + `Func-C` in `Buzz.jsx` case above), simply create a function in it to be called by each registered function like [`commonFuncInFile` in the demo code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
 - Among _multiple source files_ (`Func-A` in `Hello.jsx` + `Func-B` in `World.jsx` case above), create a separated file to be imported by each source file to be called by each registered function like`commonFuncExternal` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
 
 ### 2-5. The Difference between React (with hooks) and Vanilla JS (pure JavaScript only)
