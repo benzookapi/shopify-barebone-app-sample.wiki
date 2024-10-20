@@ -188,10 +188,10 @@ function Extension() { // This function cannot be `async`.
   console.log(`${res}`); // In this timing, `res` is possible to be empty.
 
   const my_func2 = async () => {
-    res = await useApplyAttributeChange();
+    res2 = await useApplyAttributeChange();
   };
 
-  my_func2();
+  my_func2(); // my_func2() doesn't await my_func()
 
   console.log(`${res2}`);
 
@@ -201,6 +201,34 @@ function Extension() { // This function cannot be `async`.
 
 ```
 
-In this case, 
+In this case, `my_func()` and `my_func2()` get executed almost in parallel, so `useApplyAttributeChange()` doesn't await  `useApplyDiscountCodeChange()`, either. if you want to do so, call them in a single `async` function with `await` or use the callback.
 
+
+```JavaScript
+function Extension() {
+
+  let res = {};
+  let res2 = {};
+
+  const my_func = async () => {
+    res = await useApplyDiscountCodeChange();
+    res2 = await useApplyAttributeChange(); // 
+  };
+
+  my_func(); 
+
+  // Or 
+
+  useApplyDiscountCodeChange().then((res) => {
+     useApplyAttributeChange().then((res2) => {
+       console.log(`${res}`);
+       console.log(`${res2}`);
+     });
+  });
+
+  ....  
+
+}
+
+```
 
