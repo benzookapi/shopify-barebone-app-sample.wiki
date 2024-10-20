@@ -205,7 +205,7 @@ function Extension() { // This line cannot be `async function Extension()`.
 
 ```
 
-In this case, `my_func()` and `my_func2()` get executed almost in parallel, so `useApplyAttributeChange()` doesn't await  `useApplyDiscountCodeChange()`, either. if you want to do so, call them in a single `async` function with `await` or use the callback.
+In this case, `my_func()` and `my_func2()` get executed almost in parallel (`async`), so `useApplyAttributeChange()` doesn't await  `useApplyDiscountCodeChange()` (`sequential`). if you want to make both `sequential`, call them in a single `async` function with `await` or use the first API's callback.
 
 
 ```JavaScript
