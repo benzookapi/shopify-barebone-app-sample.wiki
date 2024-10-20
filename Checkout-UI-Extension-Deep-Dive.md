@@ -7,14 +7,19 @@ This document describes about how [Checkout UI Extensions](https://shopify.dev/d
 - [This sample app's code](../tree/main/extensions/my-checkout-ui-ext-2)
 
 ## 2. How Checkout UI Extensions work inside
-The following demo reads metafields and accepts discount codes in [cart attributes](https://shopify.dev/docs/storefronts/themes/architecture/templates/cart#support-cart-notes-and-attributes) and checkout input field both to share the value with each other. You may notice that a console.log for `Extension() / useSettings` at [the beginning of the extension code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) that is called when the extension is loaded by Shopify,  **gets output multiple times** and **output again if the buyer changed the discount code** in checkout UI. 
+The following demo reads metafields and accepts discount codes in [cart attributes](https://shopify.dev/docs/storefronts/themes/architecture/templates/cart#support-cart-notes-and-attributes) and checkout input field both to share the value with each other. You may notice that a console.log for `Extension() / useSettings` at [the beginning of the extension code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) that is called when the extension is loaded by Shopify,  **gets output multiple times** and **output again if the buyer changes the discount code** in checkout UI. 
 
 [Demo](https://github.com/user-attachments/assets/ca72e8c9-2781-401b-b214-2421fb43fd14)
 
-Also, the next demo shows the number of the console outputs differs based on the extension settings that enables / disables reading the metafields, cart attributes, and discount codes with [Checkout UI Extension APIs](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis). If you read more data from the React hooks (`use***()`), the number of log outputs get increased, which means the extension loading with [the registered function = Extension()](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) **gets  called multiply**.
+<p align="center">Demo 1: How the extension gets loaded multiply<p>
+
+Also, the next demo shows the number of the console outputs differs based on the extension settings that enables / disables reading the metafields, cart attributes, and discount codes with [the extension API hooks](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis). If you read more data from the React hooks (`use***()`), the number of log outputs get increased, which means the extension loading with [the registered function = Extension()](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) **gets  called multiply based on how many times data reference APIs are called**.
 
 [Demo](https://github.com/user-attachments/assets/ff9906b0-c76b-4a54-8d7a-a0e68dc6c45f) 
 
+<p align="center">Demo 2: How the number of loading executions get increased or reduced<p>
+
+If you are not aware of this behavior and expect the extension loading is always single, you will fall in some pitfalls.
 
 ### 2-1. Understanding the relation among source codes, extension targets, and Web Workers
 The following diagram shows the relationship among extension, source code and extension targets. In an extension, a target can have a single source code (to be more accurate, single `function` to register) only and the source codes (functions) are assembled to a single Web Worker for the extension.
