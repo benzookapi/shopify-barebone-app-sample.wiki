@@ -250,6 +250,7 @@ The following table shows the major differences between React and Vanilla JS int
 ||React|Vanila JS|
 |--|--|--|
 |How to access data |React hooks (use***())|Subscribe functions (api.***.subscribe((entry) => {}))|
+|Multiple loading|Yes (when the data access hooks are used, especially metafields ones trigger many loadings)|No (the subscribe function's callback = (entry) => {} get called multiple times)|
 
 
 ## 3. TIPS as FAQ
