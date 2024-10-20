@@ -227,14 +227,14 @@ class tS2 static
 class tD dynamic
 
 ```
-- You can implement _separated functions in separated source files_ (in the `Hello.jsx` + `World.jsx` case above) like [these extension codes](../tree/main/extensions/my-checkout-ui-ext/src) with [this configuration file](../tree/main/extensions/my-checkout-ui-ext/shopify.extension.toml). 
-- You can implement _separated functions in a single file_ (in the `Buzz.jsx` case above) like [this extension code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) with [this configuration file](../tree/main/extensions/my-checkout-ui-ext-2/shopify.extension.toml). 
+- You can implement _separated functions in separated source files_ (`Func-A` in `Hello.jsx` + `Func-B` in `World.jsx` case above) like [these extension codes](../tree/main/extensions/my-checkout-ui-ext/src) with [this configuration file](../tree/main/extensions/my-checkout-ui-ext/shopify.extension.toml). 
+- You can implement _separated functions in a single file_ (`Func-A` + `Func-B` in `Buzz.jsx` case above) like [this extension code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) with [this configuration file](../tree/main/extensions/my-checkout-ui-ext-2/shopify.extension.toml). 
 
 Note that if you set duplicated source codes (functions) to a single target in a configuration file, `shopify app deploy` command produces an error with a message like `Duplicate targets found: purchase.checkout.block.render Extension point targets must be unique`.
 
 If you want to create a common (shared) code among the extension functions, the following approaches work.
-- In _a single source file_ (in the `Buzz.jsx` case above), simply create a function in it to be called by each registered function like `commonFuncInFile` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
-- Among _multiple source files_ (in the `Hello.jsx` + `World.jsx` case above), create a separated file to be imported by each source file to be called by each registered function like`commonFuncExternal` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
+- In _a single source file_ (in `Buzz.jsx` case above), simply create a function in it to be called by each registered function like `commonFuncInFile` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
+- Among _multiple source files_ (in `Hello.jsx` + `World.jsx` case above), create a separated file to be imported by each source file to be called by each registered function like`commonFuncExternal` in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
 
 ### 2-5. The Difference between React (*.jsx with hooks) and Vanilla JS (*.js with pure JavaScript only)
 
