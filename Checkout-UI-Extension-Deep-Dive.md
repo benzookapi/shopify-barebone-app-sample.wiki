@@ -20,6 +20,8 @@ Also, the next demo shows the number of the console outputs differs based on the
 
 <p align="center">Demo 2: How the number of loading executions get increased or reduced<p>
 
+Especially, metafields need attention because their hooks don't return the value in the first some loading (you can check it with `Extension() / appMetafield` console outputs)
+
 If you want to avoid unnecessary or unexpected code executions while this multiple loading, [useEffect hook in React](https://react.dev/reference/react/useEffect) is one of approach that executes the code only when the values are changed like [this](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) (the multiple loading itself cannot be prevented, tho).
 
 #### ✅Dos
@@ -237,7 +239,10 @@ If you want to create a common (shared) code among the extension functions, the 
 - In _a single source file_ (`Buzz.jsx` case above), simply create a function in it to be called by each registered function like [`commonFuncInFile`](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) in the demo code.
 
 ### 2-5. The difference between React (with hooks) and Vanilla JS (pure JavaScript only)
-[Shopify.dev](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/components/actions/button) supports _React_ and _Vanilla JS_ for writing Checkout UI Extensions 
+[Shopify.dev](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/components/actions/button) supports _React_ and _Vanilla JS_ for writing Checkout UI Extensions, but there are some difference as follows and _React_ is recommended with more samples and easier UI reactivation.
+||React|Vanila JS|
+|Multiple loading|Yes (if the )||
+
 
 ## 3. TIPS as FAQ
 ### 3-1. Can I receive events when buyers change fields in checkout UI?
