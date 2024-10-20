@@ -119,7 +119,7 @@ Otherwise, the extension code is called one time only unless the buyer refresh t
 
 The demo above with [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) refers app metafields and the extension code (the registered function named `Extension`) gets called more than 20 times in the initial page loading in the `case 1` above.
 
-Also, it uses [useAttributeValues](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/attributes#useAttributeValues) and [applyAttributeChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/attributes#useApplyAttributeChange) (and for `Discount`) both in the initial loading too which causes **infinite loop** inside because in the `case 2` above, once the referred items changed, its reference API gets called as reloading of the extension code regardless of the value changed actually or not, so this sample uses [useStorage](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/storage#useStorage) to check if the value was changed or not with caching the result to prevent the loop in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
+Also, it uses [useDiscountCodes](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#useDiscountCodes) and [useApplyDiscountCodeChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#useApplyDiscountCodeChange) both in the initial loading which causes **infinite loop** inside because in the `case 2` above, once the referred items changed, its reference API gets called as reloading of the extension code regardless of the value changed actually or not, so this sample uses [useStorage](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/storage#useStorage) to check if the value was changed or not with caching the result to prevent the loop in [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
 
 ```mermaid
 sequenceDiagram
@@ -127,12 +127,12 @@ sequenceDiagram
     participant Extension
     participant Shopify
 
-Buyer-)Shopify: Enter the checkout flow
+Buyer-)Shopify: Enter the checkout flow with some values
 loop infinite
   Shopify-->>Extension: Load the extension code (Extension1.Func-A, etc)
-  Extension->>Shopify: Call reference APIs (useAttributeValues, etc.)
+  Extension->>Shopify: Call reference APIs to get the current value (useDiscountCodes, etc.)
   Shopify-->>Extension: Return the current value
-  Extension->>Shopify: Call update APIs (applyAttributeChange, etc.)
+  Extension->>Shopify: Call update APIs to set the given value (useApplyDiscountCodeChange, etc.)
   Shopify-->>Extension: Return the API result
 end
 ```
@@ -145,15 +145,15 @@ sequenceDiagram
     participant Extension
     participant Shopify
 
-Buyer-)Shopify: Enter the checkout flow
+Buyer-)Shopify: Enter the checkout flow with some values
 loop While the value is changed
   critical Load the extension code only when the value gets changed
     Shopify-->>Extension: Load the extension code (Extension1.Func-A, etc)
-    Extension->>Shopify: Call reference APIs (useAttributeValues, etc.)
+    Extension->>Shopify: Call reference APIs to get the current value (useDiscountCodes, etc.)
     Shopify-->>Extension: Return the current value
     Extension->>Shopify: Check the cash value with Storage API (useStorage.read)
   option if the cash value is different from the current
-    Extension->>Shopify: Call update APIs (applyAttributeChange, etc.)
+    Extension->>Shopify: Call update APIs to set the given value (useApplyDiscountCodeChange, etc.)
     Shopify-->>Extension: Return the API result
   Extension->>Shopify: Update the cash value with Storage API (useStorage.write)
     option if the cash value is the same as the current
