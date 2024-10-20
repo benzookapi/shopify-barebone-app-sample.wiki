@@ -181,7 +181,9 @@ If you want to use `await`, you have to wrap the code with your `async` function
 
 ```JavaScript
 function Extension() { // This function cannot be `async`.
+
   let res = {};
+
   const my_func = async () => {
     res = await useApplyDiscountCodeChange(); // You can add `await` inside the `async` function only.
   };
