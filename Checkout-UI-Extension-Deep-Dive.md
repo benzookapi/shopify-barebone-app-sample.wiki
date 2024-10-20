@@ -166,8 +166,8 @@ end
 
 <p align="center">Diagram 2: How to prevent the infinite loop<p>
 
-### 2-3. Writing the code asynchronous by default
-Most of Shopify Checkout UI Extension APIs are supposed to be called asynchronous (`async`) especially updating APIs like [useApplyDiscountCodeChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#useApplyDiscountCodeChange), and the extension code to be registered (`function Extension()` in this [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx)) is **NOT** `async` (if you change the code to `async function Extension()`, the extension produces the error in checkout), so the loading code can **NOT** use `await` for those async APIs above. 
+### 2-3. Most of extension code lines are executed asynchronously, not sequentially
+Most of the extension APIs are supposed to be called asynchronous (`async`) especially writing APIs like [useApplyDiscountCodeChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#useApplyDiscountCodeChange), and the extension code to be registered (`function Extension()` in [the demo code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx)) is **NOT** `async` (if you change the code to `async function Extension()`, the extension produces the error in checkout), so the loading code can **NOT** use `await` for those async APIs above. 
 
 If you want to use `await`, you have to wrap the code with your `async` functions as follows, but note that the function call itself is `async` in the loading.
 
