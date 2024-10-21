@@ -241,16 +241,21 @@ If you want to create a common (shared) code among the extension functions, the 
 - In _a single source file_ (`Buzz.jsx` case above), simply create a function in it to be called by each registered function like [`commonFuncInFile`](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) in the demo code.
 
 ### 2-5. Web Workers of each extension are Sandboxed (isolated)
-The number of Web Workers in browsers differs on how many extension blocks are added in checkout editors. For example, if you have an extension for dynamic targets, you can add multiple blocks to some areas in checkout. In this case, **the same numbers of Web Worker instances are generated as the added blocks** (i.e. if you add the two same blocks in the editor, two Web Workers run made of the same code).
+The number of Web Workers in browsers differs on how many extension blocks are added in checkout editors. For example, if you have an extension for dynamic targets, you can add multiple blocks to some areas in checkout. In this case, **the number of generated Web Worker instances are the same as the added blocks** (i.e. if you add the two same blocks in the editor, two Web Workers run made of the same code).
 
 <img width="1406" alt="WW_instances" src="https://github.com/user-attachments/assets/c252ccfa-6ed0-433d-ace0-e2ff33d3fe35">
 <p align="center">Extension blocks and Web Worker instances<p>
 
-This means that **if you add some blocks from the same extension, each block runs independently not affecting each other** and the number of loadings is multiplied by the same number of blocks (i.e. if you add the two same blocks in the editor, the extension code is called double separately in the browser).
+This means, **if you add some blocks from the same extension, each block runs independently not affecting each other** and the number of loadings is multiplied by the same number of blocks (i.e. if you add the two same blocks in the editor, the extension code is called double in the browser).
+
 <img width="1391" alt="Ext_log_1" src="https://github.com/user-attachments/assets/cf8157a2-6793-4504-8926-ab7d51b6595e">
 <img width="1427" alt="Ext_log_2" src="https://github.com/user-attachments/assets/21c52c97-2b84-4c97-9b73-6cb4fe1951f8">
-<p align="center">Number of extension blocks double the number of loading<p>
+<p align="center">Number of extension blocks multiply the number of loadings<p>
 
+The storage API used by the demo above wraps [LocalStorage APIs](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) and the actual keys of the storage are added some unique keys by Shopify which prevent conflicts with other extension blocks.
+
+<img width="1501" alt="Storage" src="https://github.com/user-attachments/assets/8035715e-4027-49e7-abda-b824ce17a2b1">
+<p align="center">How the extension storage API store the data in browsers<p>
 
 ## 3. The difference between React (with hooks) and Vanilla JS (pure JavaScript only)
 [Shopify.dev](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/components/actions/button) supports _React_ and _Vanilla JS_ both for writing the UI extensions, and this sample app has two source codes of [Checkout.jsx](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) (React) and [Checkout.js](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.js) (Vanilla JS) which you can switch in [the configuration file](../tree/main/extensions/my-checkout-ui-ext-2/shopify.extension.toml) to check how the source codes and behaviors differ. 
