@@ -252,7 +252,7 @@ This means, **if you add some blocks from the same extension, each block runs in
 <img width="1427" alt="Ext_log_2" src="https://github.com/user-attachments/assets/21c52c97-2b84-4c97-9b73-6cb4fe1951f8">
 <p align="center">Number of extension blocks multiply the number of loadings<p>
 
-The storage API used by the demo above wraps [LocalStorage APIs](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) and the actual keys of the storage are added some unique keys by Shopify which prevents key conflicts with other extension blocks.
+[The storage API](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/storage#useStorage) used by the demo above wraps [LocalStorage APIs](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) and the actual keys of the storage are added some unique keys by Shopify which prevents key conflicts with other extension blocks.
 
 <img width="1501" alt="Storage" src="https://github.com/user-attachments/assets/8035715e-4027-49e7-abda-b824ce17a2b1">
 <p align="center">How the extension storage API stores the data in browsers<p>
