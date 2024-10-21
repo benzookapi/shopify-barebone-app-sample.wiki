@@ -241,9 +241,7 @@ If you want to create a common (shared) code among the extension functions, the 
 - In _a single source file_ (`Buzz.jsx` case above), simply create a function in it to be called by each registered function like [`commonFuncInFile`](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) in the demo code.
 
 ### 2-5. The difference between React (with hooks) and Vanilla JS (pure JavaScript only)
-[Shopify.dev](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/components/actions/button) supports _React_ and _Vanilla JS_ for writing Checkout UI Extensions (_React_ is recommended with more samples and easier UI reactivation, tho).
-
-This sample has two source codes of [Checkout.jsx for React](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) and [Checkout.js for Vanilla JS](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.js) which you can switch in [configuration file](../tree/main/extensions/my-checkout-ui-ext-2/shopify.extension.toml) to check how the behaviors differ. 
+[Shopify.dev](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/components/actions/button) supports _React_ and _Vanilla JS_ both for writing the UI extensions, and this sample app has two source codes of [Checkout.jsx](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) (React) and [Checkout.js](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.js) (Vanilla JS) which you can switch in [the configuration file](../tree/main/extensions/my-checkout-ui-ext-2/shopify.extension.toml) to check how the source codes and behaviors differ. 
 
 The following table shows the major differences between React and Vanilla JS integration.
 
