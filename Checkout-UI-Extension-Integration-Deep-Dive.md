@@ -249,7 +249,7 @@ The following table shows the major differences between React and Vanilla JS int
 
 ||React|Vanila JS|
 |--|--|--|
-|How to access data |**React** hooks (useXXX()) or the same way as Vanilla JS👉|**Subscribe** functions (api.XXX.subscribe((entry) => {})) (some data like [settings](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/settings#standardapi-propertydetail-settings) can be accessed through api.XXX.**current** directly)|
+|How to access data |You can choose **React** hooks (useXXX()) or the same way as Vanilla JS👉|**Subscribe** functions (api.XXX.subscribe((entry) => {})) (some data like [settings](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/settings#standardapi-propertydetail-settings) can be accessed through api.XXX.**current** directly)|
 |Multiple loading of the extension code|**Yes** (when the data access hooks are used, especially **metafields** trigger many loadings)|**No** (the **only subscribe** function's callback = (entry) => {} get called **multiple times**)|
 |Reactivate UI automatically|**Yes** (React UI components render the data automatically when the referred variables get changed)|**No** (UI component rendering needs to be called again when the referred variables get changed)|
 |UI implementation|**Simple** (DOM syntax with JSX makes extension code simpler)|**Complex** (all DOM generation need to be `root.createComponent()` stacks without status handling APIs)|
