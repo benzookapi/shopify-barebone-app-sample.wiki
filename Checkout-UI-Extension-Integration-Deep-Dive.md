@@ -272,6 +272,6 @@ The following shows the major differences between React and Vanilla JS implement
 |UI implementation|**Simple** (DOM syntax with JSX makes extension code simpler)|**Complex** (all DOM generation need to be `root.createComponent()` stacks without status handling APIs)|
 
 
-## 4. TIPS as FAQ
-### 4-1. Can I receive events when buyers change fields in checkout UI?
-- YES
+## 4. FAQ
+1. Q: Can I receive events when buyers change fields in checkout UI (e.g. when the buyer changes their shipping address)?
+  - A: Yes.
