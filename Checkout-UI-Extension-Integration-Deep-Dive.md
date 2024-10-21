@@ -242,7 +242,7 @@ If you want to create a common (shared) code among the extension functions, the 
 
 ### 2-5. Web Workers of each extension are Sandboxed (isolated)
 The number of web workers in browsers differs on how many extension blocks are added in checkout editors. For example, if you have an extension for dynamic targets, you can add multiple blocks to some areas in checkout. In this case, the same numbers of  Web Worker instances are generated as the added blocks (i.e. if you add the two same blocks in the editor, two Web Workers run made of the same code).
-[Demo](<img width="1406" alt="WW_instances" src="https://github.com/user-attachments/assets/c252ccfa-6ed0-433d-ace0-e2ff33d3fe35">) 
+<img width="1406" alt="WW_instances" src="https://github.com/user-attachments/assets/c252ccfa-6ed0-433d-ace0-e2ff33d3fe35">
 
 
 ## 3. The difference between React (with hooks) and Vanilla JS (pure JavaScript only)
