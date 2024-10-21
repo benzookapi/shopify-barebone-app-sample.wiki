@@ -273,5 +273,5 @@ The following shows the major differences between React and Vanilla JS implement
 
 
 ## 4. FAQ
-1. Q: Can I receive events when buyers change fields in checkout UI (e.g. when the buyer changes their shipping address)?
-  - A: Yes.
+1. Can I receive events when buyers change fields in checkout UI? (e.g. when the buyer changes their shipping address)?
+   aaa
