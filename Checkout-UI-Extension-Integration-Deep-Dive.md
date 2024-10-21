@@ -273,5 +273,5 @@ The following shows the major differences between React and Vanilla JS implement
 
 
 ## 4. FAQ
-1. Can I receive events when buyers change fields in checkout UI? (e.g. when the buyer changes their shipping address)?
-   Yes: As described in [the infinite loop section](#Reading and writing the same items in a loading execution makes infinite loops), if the referred field in the code changes, Shopify calls the extension code or api.subscribe() again, so just use React hooks = useXXX() or api.XXX.subscribe() can detect the data change. 
+1. _Can I receive events when buyers change fields in checkout UI? (e.g. when the buyer changes their shipping address)_
+   **Yes:** As described in the infinite loop section, if the referred field in the code changes, Shopify calls the extension code or API subscribe again, so just use `React hooks = useXXX() or api.XXX.subscribe((entry) => {})` can detect the data change. Note that events NOT  involving data change like `Pay now` button click, or unsupported fields by React hooks or API subscribe can NOT be received. 
