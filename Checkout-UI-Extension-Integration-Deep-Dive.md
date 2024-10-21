@@ -45,7 +45,7 @@ sequenceDiagram
 
 Buyer-)Shopify: Enter the checkout flow with some values or input in checkout UI
 loop infinite
-  Shopify-->>Extension: Load the extension code (Extension1.Func-A, etc)
+  Shopify-->>Extension: Load the extension code (Extension(), etc)
   Extension->>Shopify: Call reference APIs to get the current value (useDiscountCodes, etc.)
   Shopify-->>Extension: Return the current value
   Extension->>Shopify: Call update APIs to set the given value (useApplyDiscountCodeChange, etc.)
@@ -64,7 +64,7 @@ sequenceDiagram
 Buyer-)Shopify: Enter the checkout flow with some values or input in checkout UI
 loop While the value is changed
   critical Load the extension code only when the value gets changed
-    Shopify-->>Extension: Load the extension code (Extension1.Func-A, etc)
+    Shopify-->>Extension: Load the extension code (Extension(), etc)
     Extension->>Shopify: Call reference APIs to get the current value (useDiscountCodes, etc.)
     Shopify-->>Extension: Return the current value
     Extension->>Shopify: Check the cash value with Storage API (useStorage.read)
