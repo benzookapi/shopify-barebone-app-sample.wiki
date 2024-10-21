@@ -257,7 +257,7 @@ This means, **if you add some blocks from the same extension, each block runs in
 <img width="1501" alt="Storage" src="https://github.com/user-attachments/assets/8035715e-4027-49e7-abda-b824ce17a2b1">
 <p align="center">How the extension storage API stores the data in browsers<p>
 
-_*Note that the multiple blocks from the same extension run independently, but the used key of the local storage is shared, so the local caching process affects each other (or you can say that you get the benefit of sharing data among Web Workers from the same extension)._
+_*Note that the multiple blocks from the same extension run independently, but **the used key of the local storage by the same extension  is the same (shared)**, so the local caching process affects each other (or you can say that you get the benefit of sharing data among Web Workers from the same extension)._
 
 ## 3. The difference between React (with hooks) and Vanilla JS (pure JavaScript only)
 [Shopify.dev](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/components/actions/button) supports _React_ and _Vanilla JS_ both for writing the UI extensions, and this sample app has two source codes of [Checkout.jsx](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) (React) and [Checkout.js](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.js) (Vanilla JS) which you can switch in [the configuration file](../tree/main/extensions/my-checkout-ui-ext-2/shopify.extension.toml) to check how the source codes and behaviors differ. 
