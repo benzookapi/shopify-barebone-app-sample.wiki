@@ -241,8 +241,15 @@ If you want to create a common (shared) code among the extension functions, the 
 - In _a single source file_ (`Buzz.jsx` case above), simply create a function in it to be called by each registered function like [`commonFuncInFile`](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) in the demo code.
 
 ### 2-5. Web Workers of each extension are Sandboxed (isolated)
-The number of web workers in browsers differs on how many extension blocks are added in checkout editors. For example, if you have an extension for dynamic targets, you can add multiple blocks to some areas in checkout. In this case, the same numbers of  Web Worker instances are generated as the added blocks (i.e. if you add the two same blocks in the editor, two Web Workers run made of the same code).
+The number of Web Workers in browsers differs on how many extension blocks are added in checkout editors. For example, if you have an extension for dynamic targets, you can add multiple blocks to some areas in checkout. In this case, **the same numbers of Web Worker instances are generated as the added blocks** (i.e. if you add the two same blocks in the editor, two Web Workers run made of the same code).
+
 <img width="1406" alt="WW_instances" src="https://github.com/user-attachments/assets/c252ccfa-6ed0-433d-ace0-e2ff33d3fe35">
+<p align="center">Extension blocks and Web Worker instances<p>
+
+This means that **if you add some blocks from the same extension, each block runs independently not affecting each other** and the number of loadings is multiplied by the same number of blocks (i.e. if you add the two same blocks in the editor, the extension code is called double separately in the browser).
+<img width="1391" alt="Ext_log_1" src="https://github.com/user-attachments/assets/cf8157a2-6793-4504-8926-ab7d51b6595e">
+<img width="1427" alt="Ext_log_2" src="https://github.com/user-attachments/assets/21c52c97-2b84-4c97-9b73-6cb4fe1951f8">
+<p align="center">Number of extension blocks double the number of loading<p>
 
 
 ## 3. The difference between React (with hooks) and Vanilla JS (pure JavaScript only)
