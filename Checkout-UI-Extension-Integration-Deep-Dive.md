@@ -16,7 +16,7 @@ Especially, **metafields need attention because their reference API (React hook)
 
 <p align="center">Demo 1: How the extension gets loaded multiple times and reactively<p>
 
-Also, the next demo shows the number of the console outputs differs based on the extension settings that enables / disables reading the metafields, cart attributes, and discount codes with [the extension API hooks](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis). If you read more data from the React hooks (`use***()`), the number of log outputs get increased, which means the extension loading code ([the registered function = Extension()](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx)) **gets  called multiple times based on how many times data reference APIs are called**.
+Also, the next demo shows the number of the console outputs differs based on the extension settings that enables / disables reading the metafields, cart attributes, and discount codes with [the extension API hooks](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis). If you read more data from the React hooks (`useXXX()`), the number of log outputs get increased, which means the extension loading code ([the registered function = Extension()](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx)) **gets  called multiple times based on how many times data reference APIs are called**.
 
 [Demo](https://github.com/user-attachments/assets/ff9906b0-c76b-4a54-8d7a-a0e68dc6c45f) 
 
