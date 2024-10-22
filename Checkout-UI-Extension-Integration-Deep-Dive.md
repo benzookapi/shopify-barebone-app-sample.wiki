@@ -20,7 +20,7 @@ Also, the next demo shows the number of the console outputs differs based on the
 
 [Demo](https://github.com/user-attachments/assets/ff9906b0-c76b-4a54-8d7a-a0e68dc6c45f) 
 
-<p align="center">Demo 2: How the number of loading executions get increased or reduced<p>
+<p align="center">Demo 2: How the number of loading executions get increased or decreased<p>
 
 If you want to avoid unnecessary or unexpected code executions, [useEffect hook](https://react.dev/reference/react/useEffect) is one of approach that executes the code only when the values are changed like [this code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx).
 
