@@ -1,4 +1,4 @@
-This document describes about how [Checkout UI Extensions](https://shopify.dev/docs/api/checkout-ui-extensions) get loaded and work in browsers as [Web Workers](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API), which helps you to integrate them effectively and avoid pitfalls of unexpected issues.
+This document describes about how [Checkout UI Extensions](https://shopify.dev/docs/api/checkout-ui-extensions) work in browsers as [Web Workers](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API), which helps you to integrate them effectively and avoid pitfalls or unexpected issues.
 
 ## 1. Useful resources
 - [Shopify developer site resources](https://shopify.dev/docs/api/checkout-ui-extensions#resources)
@@ -6,11 +6,11 @@ This document describes about how [Checkout UI Extensions](https://shopify.dev/d
 - [Worker in Web Worker API](https://developer.mozilla.org/en-US/docs/Web/API/Worker) (postMessage() is used by Remote UI above)
 - [This sample app's code](../tree/main/extensions/my-checkout-ui-ext-2)
 
-## 2. How Checkout UI Extensions work inside
+## 2. How Checkout UI Extensions work
 ### 2-1. The extension loading happens multiple times and reactively
-The following demo reads metafields and accepts discount codes in [cart attributes](https://shopify.dev/docs/storefronts/themes/architecture/templates/cart#support-cart-notes-and-attributes) and checkout input field both to share the value with each other. You may notice that a console.log for `Extension() / useSettings` at [the beginning of the extension code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) that is called when the extension is loaded by Shopify,  **gets output multiple times** and **output again if the buyer changes the discount code** in checkout UI. 
+The following demo reads metafields and accepts discount codes in [cart attributes](https://shopify.dev/docs/storefronts/themes/architecture/templates/cart#support-cart-notes-and-attributes) and checkout UI both to share the value with each other. You may notice that a console.log for `Extension() / useSettings` at [the beginning of the extension code](../tree/main/extensions/my-checkout-ui-ext-2/src/Checkout.jsx) **gets output multiple times** and **output again if the buyer changes the discount code** in the checkout UI. 
 
-Especially, **metafields need attention because their hooks don't return values in the first loadings** (you can check it with `Extension() / appMetafield` console outputs from the code which shows [useAppMetafields](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/metafields#useAppMetafields) hooks return empty values in the first some calls).
+Especially, **metafields need attention because their reference API (React hook) doesn't return values in the first loadings** (you can check it with `Extension() / appMetafield` console outputs from the code which shows [useAppMetafields](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/metafields#useAppMetafields) hooks return empty values in the first some calls).
 
 [Demo](https://github.com/user-attachments/assets/ca72e8c9-2781-401b-b214-2421fb43fd14)
 
