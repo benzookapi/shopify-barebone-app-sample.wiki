@@ -150,6 +150,26 @@ function Extension() {
 
 ```
 
+When you call those _async_ APIs multiple times at once (e.g. you call [applyCartLinesChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/cart-lines#checkoutapi-propertydetail-applycartlineschange) with [applyDiscountCodeChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#checkoutapi-propertydetail-applydiscountcodechange) for an array of products in a loop, etc.), sometimes those produces an error because those data writing APIs are _costly_. In this case, you can use [recursion function](https://en.wikipedia.org/wiki/Recursion_(computer_science)) approach which stack each call sequentially as [addProducts function in this code](https://github.com/benzookapi/shopify-barebone-app-sample/blob/main/extensions/my-checkout-ui-ext/src/Upsell.jsx) does. 
+
+```JavaScript
+const = applyCartLinesChange = useApplyCartLinesChange();
+
+const product_ids = [1,2,3,4,....];  // Product IDs to add to the current line items
+
+product_ids.map((id) => {
+  applyCartLinesChange({
+    type: "addCartLine",
+    merchandiseId: id,
+    quantity: 1,
+  }).then((r) => {
+     // This sometimes produces an error.
+  });
+});
+
+```
+
+
 ### 2-4. The relation among source codes, extension targets, and Web Workers
 The following diagram shows the relationship among extensions, source codes and extension targets. In an extension, a target can have a single source code (to be more accurate, single `function` to register) only and the source codes (functions) are assembled to a single Web Worker for the extension.
 
