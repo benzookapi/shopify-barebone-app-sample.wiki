@@ -151,16 +151,16 @@ function Extension() {
 ```
 
 #### ✅How to call multiple costly APIs asynchronous safely (without errors)
-When you call those `async` APIs multiple times at once (e.g. you call [applyCartLinesChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/cart-lines#checkoutapi-propertydetail-applycartlineschange) with [applyDiscountCodeChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#checkoutapi-propertydetail-applydiscountcodechange) for an array of products in a loop, etc.), sometimes those produces an error because those data writing APIs are _costly_.
+When you call those `async` APIs multiple times at once (e.g. you call [applyCartLinesChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/cart-lines#checkoutapi-propertydetail-applycartlineschange) with [useApplyAttributeChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/attributes#useApplyAttributeChange) for an array of products in a loop, etc.), sometimes this produces an error because those data writing APIs are _costly_.
 
 ```JavaScript
 const applyCartLinesChange = useApplyCartLinesChange();
-const applyAttributeChange = useApplyCartLinesChange();
+const applyAttributeChange = useApplyAttributeChange();
 
 const product_ids = [1,2,3,4,....];  // Product IDs to add to the current line items and set to the cart attributes
 
 product_ids.map((id) => {
-  applyCartLinesChange({ // This happens async.
+  applyCartLinesChange({ // This happens async and you cannot add `await` because each block of `map` and other loops are NOT async. 
     type: "addCartLine",
     merchandiseId: id,
     quantity: 1,
@@ -173,7 +173,7 @@ product_ids.map((id) => {
       console.log(`r2: ${JSON.stringify(r2)}`);
     });     
   });
-}); // In this loop, sometimes errors happen due to overloading of costly async functions.
+}); // Within this loop, sometimes an error happens due to the overload of heavy API async calls
 
 ```
 
@@ -181,14 +181,14 @@ In this case, you can use [recursive function](https://en.wikipedia.org/wiki/Rec
 
 ```JavaScript
 const applyCartLinesChange = useApplyCartLinesChange();
-const applyAttributeChange = useApplyCartLinesChange();
+const applyAttributeChange = useApplyAttributeChange();
 
 const product_ids = [1,2,3,4,....];  // Product IDs to add to the current line items and set to the cart attributes
 
-const addProducts = (i) => { // Receive the index of the product id array above.
+const addProducts = (i) => { // Define a recursive function to accept the index of the array above.
   applyCartLinesChange({ // This happens async.
     type: "addCartLine",
-    merchandiseId: product_ids[I], // Get the product id with the given index from the array.
+    merchandiseId: product_ids[i], // Get the id with the given index from the array.
     quantity: 1,
   }).then((r1) => {
     applyAttributeChange({ // This happens async.
@@ -201,7 +201,7 @@ const addProducts = (i) => { // Receive the index of the product id array above.
   });
 };
 
-addProducts(0); // Starts with the first id (index 0) in the array.
+addProducts(0); // Starts with the first id (index 0) of the array.
 
 
 ```
