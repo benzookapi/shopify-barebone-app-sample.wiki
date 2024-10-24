@@ -196,6 +196,7 @@ const addProducts = (i) => { // Define a recursive function to accept the index 
       key: 'last_added_product_id',
       value: `${product_ids[i]}`
     }).then((r2) => {
+      console.log(`r2: ${JSON.stringify(r2)}`);
       if (i + 1 < product_ids.length) return addProducts(i + 1); // If the index is in the middle of array, call the next index **Recursively**
     });     
   });
