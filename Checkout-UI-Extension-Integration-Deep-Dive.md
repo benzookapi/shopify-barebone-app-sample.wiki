@@ -150,7 +150,7 @@ function Extension() {
 
 ```
 
-#### TIPS
+#### ✅How to call multiple costly APIs asynchronous safely (without errors)
 When you call those `async` APIs multiple times at once (e.g. you call [applyCartLinesChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/cart-lines#checkoutapi-propertydetail-applycartlineschange) with [applyDiscountCodeChange](https://shopify.dev/docs/api/checkout-ui-extensions/unstable/apis/discounts#checkoutapi-propertydetail-applydiscountcodechange) for an array of products in a loop, etc.), sometimes those produces an error because those data writing APIs are _costly_.
 
 ```JavaScript
