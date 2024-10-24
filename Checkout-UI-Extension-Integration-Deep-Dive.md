@@ -157,7 +157,7 @@ When you call those `async` APIs multiple times at once (e.g. you call [applyCar
 const applyCartLinesChange = useApplyCartLinesChange();
 const applyAttributeChange = useApplyAttributeChange();
 
-const product_ids = [1,2,3,4,....];  // Product IDs to add to the current line items and set to the cart attributes
+const product_ids = [1001,2002,3003,4004,....];  // Product IDs to add to the current line items and set to the cart attributes
 
 product_ids.map((id) => {
   applyCartLinesChange({ // This happens async and you can NOT add `await` because each block of `map` and other loops are NOT async. 
@@ -183,7 +183,7 @@ In this case, you can use [recursive function](https://en.wikipedia.org/wiki/Rec
 const applyCartLinesChange = useApplyCartLinesChange();
 const applyAttributeChange = useApplyAttributeChange();
 
-const product_ids = [1,2,3,4,....];  // Product IDs to add to the current line items and set to the cart attributes
+const product_ids = [1001,2002,3003,4004,....];  // Product IDs to add to the current line items and set to the cart attributes
 
 const addProducts = (i) => { // Define a recursive function to accept the index of the array above.
   applyCartLinesChange({ // This happens async.
