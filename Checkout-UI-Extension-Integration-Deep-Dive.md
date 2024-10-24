@@ -160,7 +160,7 @@ const applyAttributeChange = useApplyAttributeChange();
 const product_ids = [1,2,3,4,....];  // Product IDs to add to the current line items and set to the cart attributes
 
 product_ids.map((id) => {
-  applyCartLinesChange({ // This happens async and you cannot add `await` because each block of `map` and other loops are NOT async. 
+  applyCartLinesChange({ // This happens async and you can NOT add `await` because each block of `map` and other loops are NOT async. 
     type: "addCartLine",
     merchandiseId: id,
     quantity: 1,
@@ -197,7 +197,8 @@ const addProducts = (i) => { // Define a recursive function to accept the index 
       value: `${product_ids[i]}`
     }).then((r2) => {
       console.log(`r2: ${JSON.stringify(r2)}`);
-      if (i + 1 < product_ids.length) return addProducts(i + 1); // If the index is in the middle of array, call the next index **Recursively**
+      // If the index is in the middle of array, call the next index `recursively`.
+      if (i + 1 < product_ids.length) return addProducts(i + 1); 
     });     
   });
 };
