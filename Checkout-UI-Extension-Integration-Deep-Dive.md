@@ -336,3 +336,6 @@ The following shows the major differences between React and Vanilla JS implement
 
 ## 5. Disclaimer
 _This document is NOT an official tutorial or specification from Shopify, just use for helping you to implement Shopify Checkout UI Extension effectively and fit more use cases. The information described here is possible to be changed by Shopify future updates._
+
+## 6. Other language versions
+- [Japanese](./Checkout-UI-Extension-%E5%AE%9F%E8%A3%85%E8%A9%B3%E7%B4%B0)
