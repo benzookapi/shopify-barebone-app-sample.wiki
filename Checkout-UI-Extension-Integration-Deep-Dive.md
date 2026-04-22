@@ -67,12 +67,12 @@ loop While the value is changed
     Shopify-->>Extension: Load the extension code (Extension(), etc)
     Extension->>Shopify: Call reference APIs to get the current value (useDiscountCodes, etc.)
     Shopify-->>Extension: Return the current value
-    Extension->>Shopify: Check the cash value with Storage API (useStorage.read)
-  option if the cash value is different from the current
+    Extension->>Shopify: Check the cache value with Storage API (useStorage.read)
+  option if the cache value is different from the current
     Extension->>Shopify: Call update APIs to set the given value (useApplyDiscountCodeChange, etc.)
     Shopify-->>Extension: Return the API result
-  Extension->>Shopify: Update the cash value with Storage API (useStorage.write)
-    option if the cash value is the same as the current
+  Extension->>Shopify: Update the cache value with Storage API (useStorage.write)
+    option if the cache value is the same as the current
   Extension->>Extension: Do nothing
   end
 end
@@ -332,7 +332,7 @@ The following shows the major differences between React and Vanilla JS implement
 
 ## 4. FAQ
 1. _Can I receive events when buyers change fields in checkout UI? (e.g. when the buyer changes their shipping address)_
-   **Yes:** As described in the infinite loop section, if the field referred by the code changes, Shopify calls the extension code (function) or API subscribe again, so just use `React hooks = useXXX() or api.XXX.subscribe((entry) => {})` can detect the data change. Note that events NOT  involving data change like `Pay now` button click, or unsupported fields by React hooks or API subscribe can NOT be received (in this case, [Web Pixels](https://shopify.dev/docs/api/web-pixels-api#app-web-pixels) events might work but those events can be received only, can NOT be used for impacting checkout like blocking or changing data, etc., just for sending data to other places only). 
+   **Yes:** As described in the infinite loop section, if the field referred by the code changes, Shopify calls the extension code (function) or API subscribe again, so just use `React hooks = useXXX() or api.XXX.subscribe((entry) => {})` can detect the data change. Note that events NOT  involving data change like `Pay now` button click, or unsupported fields by React hooks or API subscribe can NOT be received (in this case, [Web Pixels](https://shopify.dev/docs/api/web-pixels-api#app-web-pixels) events like `checkout_completed` might work but those events can be received only, can NOT be used for impacting checkout like blocking or changing data, etc., just for sending data to other places only). 
 
 ## 5. Disclaimer
 _This document is NOT an official tutorial or specification from Shopify, just use for helping you to implement Shopify Checkout UI Extension effectively and fit more use cases. The information described here is possible to be changed by Shopify future updates._
