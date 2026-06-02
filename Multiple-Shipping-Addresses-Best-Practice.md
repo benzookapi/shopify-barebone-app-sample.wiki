@@ -139,11 +139,3 @@ Use **B. Checkout Split** when the merchant accepts separate payments and separa
 ### Scenario 3. One payment and complete shipping control are required
 
 Use **C. Cart Attributes + Shipment Segmentation** only when the merchant has custom fulfillment operations or a 3PL that can read additional order data and split shipments.
-
-## 6. Potential samples to add
-
-This repository already has useful samples for Option B and Option C. The most useful missing samples would be:
-
-- Draft Order multi-shipping proof of concept using `draftOrderCreate` and `invoiceUrl`.
-- Checkout UI Extension address collection UI that writes structured delivery instructions to cart attributes.
-- Order webhook sample that reads cart attributes or line item properties and sends shipment-splitting data to an external 3PL.
