@@ -1,5 +1,5 @@
 # [OAuth Flow](https://shopify.dev/docs/apps/build/authentication-authorization/authenticate-standalone-apps)
-## App installation flow to obtain Admin API access token to store in app DB
+## App install flow to get Admin API access token and store in app DB
 [Demo](https://github.com/user-attachments/assets/fe8bfbe6-d1a2-4c92-9f6a-0101af9b00b7)
 - [Check details](../blob/main/docs/00-ARCHITECTURE.md#first-embedded-access-and-oauth)
 
