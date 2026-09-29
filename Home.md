@@ -1,5 +1,9 @@
-# [Session Token (ID Token)](https://shopify.dev/docs/apps/auth/oauth/session-tokens)
+# [OAuth Flow](https://shopify.dev/docs/apps/build/authentication-authorization/authenticate-standalone-apps)
+## App installation flow to obtain Admin API access token to store in app DB
+[Demo](https://github.com/user-attachments/assets/cfc789e2-f7d4-48b0-8afa-d0f211c5c3f7)
+- [Check details](.[./blob/main/docs/01-sessiontoken.md](../blob/main/docs/00-ARCHITECTURE.md#first-embedded-access-and-oauth))
 
+# [Session Token (ID Token)](https://shopify.dev/docs/apps/auth/oauth/session-tokens)
 ## Basic usage of Session Token (ID Token)
 [Demo](https://github.com/user-attachments/assets/a95cf4b9-a476-4e42-a52d-02e809f82e1f)
 - [Check details](../blob/main/docs/01-sessiontoken.md)
@@ -9,7 +13,6 @@
 - [Check details](../blob/main/docs/00-ARCHITECTURE.md#non-embedded-service-connector)
 
 # [Admin Link](https://shopify.dev/docs/apps/admin/admin-links/getting-started)
-
 ## External page protection and link to selected data
 [Demo](https://github-production-user-asset-6210df.s3.amazonaws.com/899580/263047737-f6666a82-4509-42d6-8932-40d8bbd7b173.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20231201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20231201T052758Z&X-Amz-Expires=300&X-Amz-Signature=b1348a3b3eef18c4d5d5081a0dbbeb03a8a4fb0d004a2a0643726ecdf5c0a421&X-Amz-SignedHeaders=host&actor_id=899580&key_id=0&repo_id=586176785)
 - [Dev. doc](https://shopify.dev/docs/api/app-bridge/previous-versions/app-bridge-from-npm/app-setup)
