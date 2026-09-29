@@ -13,8 +13,8 @@
 - [Check details](../blob/main/docs/00-ARCHITECTURE.md#non-embedded-service-connector)
 
 # [Admin Link](https://shopify.dev/docs/apps/admin/admin-links/getting-started)
-## External page protection and link to selected data
-[Demo](https://github.com/user-attachments/assets/fc7e99d3-d7d7-4e53-82a5-c4098618e4e1)
+## Link to selected product details with raw app server URL protected
+[Demo](https://github.com/user-attachments/assets/3c356aa5-dc71-4844-acf9-3a3e38e56b08)
 - [Get details](../blob/main/docs/02-adminlink.md)
 
 # [Theme App Extension](https://shopify.dev/docs/apps/online-store/theme-app-extensions)
