@@ -5,11 +5,8 @@
 - [Check details](../blob/main/docs/01-sessiontoken.md)
 
 ## For external service connection
-[Demo](https://github-production-user-asset-6210df.s3.amazonaws.com/899580/263046601-f8d28235-484a-4bf9-984d-30754a9289a9.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20231201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20231201T052707Z&X-Amz-Expires=300&X-Amz-Signature=5a510227898f984afe22ff2347efc102facfec88fc2d558fccd8cbec7e733f6b&X-Amz-SignedHeaders=host&actor_id=899580&key_id=0&repo_id=586176785)
-- [Dev. doc](https://openid.net/specs/openid-connect-core-1_0.html#IDToken%5C)
-- [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample%20mocklogin&type=code)
-
-
+[Demo](https://github.com/user-attachments/assets/d5f37060-81e8-4336-8ff2-937b3af010d8)
+- [Check details](../blob/main/docs/00-ARCHITECTURE.md#non-embedded-service-connector)
 
 # [Admin Link](https://shopify.dev/docs/apps/admin/admin-links/getting-started)
 
