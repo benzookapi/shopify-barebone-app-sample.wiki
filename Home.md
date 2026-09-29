@@ -14,9 +14,8 @@
 
 # [Admin Link](https://shopify.dev/docs/apps/admin/admin-links/getting-started)
 ## External page protection and link to selected data
-[Demo](https://github-production-user-asset-6210df.s3.amazonaws.com/899580/263047737-f6666a82-4509-42d6-8932-40d8bbd7b173.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20231201%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20231201T052758Z&X-Amz-Expires=300&X-Amz-Signature=b1348a3b3eef18c4d5d5081a0dbbeb03a8a4fb0d004a2a0643726ecdf5c0a421&X-Amz-SignedHeaders=host&actor_id=899580&key_id=0&repo_id=586176785)
-- [Dev. doc](https://shopify.dev/docs/api/app-bridge/previous-versions/app-bridge-from-npm/app-setup)
-- [Get the code](https://github.com/search?q=repo%3Abenzookapi%2Fshopify-barebone-app-sample+adminlink&type=code)
+[Demo](https://github.com/user-attachments/assets/fc7e99d3-d7d7-4e53-82a5-c4098618e4e1)
+- [Get details](../blob/main/docs/02-adminlink.md)
 
 # [Theme App Extension](https://shopify.dev/docs/apps/online-store/theme-app-extensions)
 
