@@ -9,7 +9,7 @@
 - [Check details](../blob/main/docs/01-sessiontoken.md)
 
 ## For external service connection
-[Demo](https://github.com/user-attachments/assets/d5f37060-81e8-4336-8ff2-937b3af010d8)
+[Demo](https://github.com/user-attachments/assets/557d5862-2d4d-42e2-9bcf-a19fb5798988)
 - [Check details](../blob/main/docs/00-ARCHITECTURE.md#non-embedded-service-connector)
 
 # [Admin Link](https://shopify.dev/docs/apps/admin/admin-links/getting-started)
