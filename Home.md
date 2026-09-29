@@ -1,7 +1,7 @@
 # [Session Token (ID Token)](https://shopify.dev/docs/apps/auth/oauth/session-tokens)
 
 ## Basic usage of Session Token (ID Token)
-[Demo](https://github.com/user-attachments/assets/f7f07d91-d453-4d35-ba47-7861f4fa8620)
+[Demo](https://github.com/user-attachments/assets/69a9dc00-49b2-4a06-bf98-a359b9017a75)
 - [Check details](../blob/main/docs/01-sessiontoken.md)
 
 ## For external service connection
