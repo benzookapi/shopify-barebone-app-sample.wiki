@@ -24,9 +24,12 @@
 - [Get details](../blob/main/docs/03-themeapp.md)
 
 ## Line item properties, and Cart notes and attributes insertion without touching the original theme Liquid
-[Demo](https://github.com/benzookapi/shopify-barebone-app-sample/assets/899580/f1fb93b5-34da-4440-b10a-fe8ad28d6c68)
-- [Dev. doc](https://shopify.dev/docs/themes/architecture/templates/product#line-item-properties)
-- [Get the code](../blob/main/extensions/my-theme-app-ext/blocks/app-block.liquid)
+[Demo](
+
+https://github.com/user-attachments/assets/ea1d6aa7-e78a-4560-be0a-9c02dfd5582d
+
+)
+- [Get details](../blob/main/docs/03-themeapp.md#cart-data-persistence-sequence)
 
 # [Function for Discount](https://shopify.dev/docs/api/functions/reference/order-discounts)
 
