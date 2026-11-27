@@ -24,11 +24,7 @@
 - [Get details](../blob/main/docs/03-themeapp.md)
 
 ## Line item properties, and Cart notes and attributes insertion without touching the original theme Liquid
-[Demo](
-
-https://github.com/user-attachments/assets/ea1d6aa7-e78a-4560-be0a-9c02dfd5582d
-
-)
+[Demo](https://github.com/user-attachments/assets/ea1d6aa7-e78a-4560-be0a-9c02dfd5582d)
 - [Get details](../blob/main/docs/03-themeapp.md#cart-data-persistence-sequence)
 
 # [Function for Discount](https://shopify.dev/docs/api/functions/reference/order-discounts)
